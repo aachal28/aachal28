@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://YOUR-USERNAME.github.io/code-station/" target="_blank">
-    <img src="./code-station.svg" width="560" alt="The Code Station — Click to launch live interactive workspace" />
+    <img src="./code-station.svg"  alt="The Code Station — Click to launch live interactive workspace" />
   </a>
 </p>
 
