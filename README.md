@@ -1,7 +1,15 @@
 # Hi 👋, I'm Aachal, a Developer, Designer, and Content Creator.
-<br>
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=26b2cvbtfsh5hbyp21n432hma&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
---------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+<p align="center">
+  <a href="https://YOUR-USERNAME.github.io/code-station/" target="_blank">
+    <img src="./code-station.svg" width="560" alt="The Code Station — Click to launch live interactive workspace" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>✨ Click the desk above to open the interactive live version (Real-time clock, Light Switch, Currently Reading & Spotify Live)</sub>
+</p>-----------------------------------------------------------------------------------------------------------------------------------------------
 
 ## About Me 🔍
 
