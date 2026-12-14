@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1066" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1066" width="100%" height="100%">
   <defs>
+    
     <linearGradient id="wallGrad" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#F7C948" />
       <stop offset="100%" stop-color="#F3C13A" />
@@ -23,6 +24,11 @@
     <linearGradient id="chairBlue" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#B5D0EA" />
       <stop offset="100%" stop-color="#8CB1D6" />
+    </linearGradient>
+    <linearGradient id="windowSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BAE6FD" />
+      <stop offset="65%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#FEF9C3" />
     </linearGradient>
     <radialGradient id="neonWallWash" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#FF38A8" stop-opacity="0.32" />
@@ -69,6 +75,10 @@
         0%, 49% { opacity: 1; }
         50%, 100% { opacity: 0; }
       }
+      @keyframes cloudDrift {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(10px); }
+      }
 
       .anim-left-typing {
         transform-origin: 45px 585px;
@@ -85,465 +95,606 @@
       .cursor-blink {
         animation: codeCursor 0.9s infinite;
       }
+      .cloud-float {
+        animation: cloudDrift 8s infinite ease-in-out;
+      }
     </style>
   </defs>
 
   
-  <rect width="800" height="895" fill="url(#wallGrad)" />
-  <ellipse cx="278" cy="235" rx="230" ry="155" fill="url(#neonWallWash)" />
-  <rect y="895" width="800" height="171" fill="url(#floorGrad)" />
-  <rect y="886" width="800" height="9" fill="#F8F9FA" class="ink-thin" />
+  <rect width="1440" height="895" fill="url(#wallGrad)" />
+  <rect y="895" width="1440" height="171" fill="url(#floorGrad)" />
+  <rect y="886" width="1440" height="9" fill="#F8F9FA" class="ink-thin" />
 
   
-  <g transform="translate(278, 180)">
-    <g text-anchor="middle" font-family="&#39;Segoe UI&#39;, &#39;Helvetica Neue&#39;, Arial, sans-serif">
-      <g filter="url(#neonGlow)">
-        <text x="0" y="15" font-size="50" font-weight="400" letter-spacing="5" fill="#00F0FF" stroke="#00F0FF" stroke-width="2.5">THE</text>
-        <text x="0" y="160" font-size="50" font-weight="400" letter-spacing="4" fill="#00F0FF" stroke="#00F0FF" stroke-width="2.5">STATION</text>
-      </g>
-      <text x="0" y="15" font-size="50" font-weight="400" letter-spacing="5" fill="#E8FFFF">THE</text>
-      <text x="0" y="160" font-size="50" font-weight="400" letter-spacing="4" fill="#E8FFFF">STATION</text>
-    </g>
-    <g text-anchor="middle" font-family="&#39;Segoe UI&#39;, &#39;Helvetica Neue&#39;, Arial, sans-serif">
-      <g filter="url(#neonGlow)">
-        <text x="0" y="88" font-size="62" font-weight="500" letter-spacing="3" fill="#FF38A8" stroke="#FF38A8" stroke-width="2.8">&lt;CODE/&gt;</text>
-      </g>
-      <text x="0" y="88" font-size="62" font-weight="500" letter-spacing="3" fill="#FFEAF6">&lt;CODE/&gt;</text>
-    </g>
-  </g>
-
   
-  <g id="bookshelf">
-    <polygon points="525,318 542,300 542,970 525,970" fill="#D49B22" opacity="0.55" />
-    <rect x="542" y="348" width="118" height="622" fill="#D8A024" opacity="0.4" />
-    <rect x="668" y="395" width="95" height="575" fill="#D8A024" opacity="0.4" />
-    <rect x="542" y="310" width="11" height="665" fill="#F8F9FA" class="ink" />
-    <rect x="662" y="246" width="12" height="729" fill="#FFFFFF" class="ink" />
-    <polygon points="674,246 686,252 686,975 674,975" fill="#E4E7EC" class="ink" />
-    <rect x="762" y="395" width="11" height="580" fill="#F5F7FA" class="ink" />
-    <rect x="542" y="352" width="120" height="10" fill="#FFFFFF" class="ink" />
-    <rect x="542" y="522" width="120" height="10" fill="#FFFFFF" class="ink" />
-    <rect x="542" y="688" width="120" height="10" fill="#FFFFFF" class="ink" />
-    <rect x="542" y="852" width="231" height="11" fill="#FFFFFF" class="ink" />
-    <rect x="542" y="936" width="231" height="39" fill="#F4F6F9" class="ink" />
-    <rect x="586" y="863" width="144" height="73" fill="#F7C948" class="ink" />
-    <rect x="686" y="395" width="108" height="10" fill="#FFFFFF" class="ink" />
-    <rect x="786" y="352" width="8" height="43" fill="#FFFFFF" class="ink" />
-    <rect x="686" y="572" width="108" height="10" fill="#FFFFFF" class="ink" />
-    <rect x="786" y="528" width="8" height="44" fill="#FFFFFF" class="ink" />
-    <rect x="686" y="736" width="102" height="10" fill="#FFFFFF" class="ink" />
-    <rect x="780" y="694" width="8" height="42" fill="#FFFFFF" class="ink" />
-
+  
+  <g id="left-room-extension">
     
-    <g transform="translate(562, 274)">
-      <path d="M 10 78 L 10 50 Q 10 32 28 32 L 46 32 Q 56 32 56 48 L 56 78 L 46 78 L 46 60 L 24 60 L 24 78 Z" fill="#8C5332" class="ink" />
-      <path d="M 52 36 Q 68 28 65 8 Q 62 0 56 6 Q 55 22 46 26" fill="none" stroke="#8C5332" stroke-width="7" stroke-linecap="round" />
-      <path d="M 52 36 Q 68 28 65 8 Q 62 0 56 6 Q 55 22 46 26" fill="none" class="ink" />
-      <path d="M 38 35 Q 48 35 46 50 Q 38 50 38 35 Z" fill="#A46642" class="ink-thin" />
-      <circle cx="52" cy="34" r="2" fill="#1E1C1A" />
-    </g>
-    <g transform="translate(566, 342)">
-      <circle cx="7" cy="2" r="12" fill="url(#candleGlow)" />
-      <rect x="2" y="5" width="10" height="5" rx="1" fill="#E5E7EB" class="ink-thin" />
-      <ellipse cx="7" cy="2" rx="2" ry="3.5" fill="#FFF176" />
-    </g>
-    <g transform="translate(624, 294)">
-      <polygon points="4,28 32,28 27,58 9,58" fill="#F8FAFC" class="ink" />
-      <circle cx="18" cy="20" r="11" fill="#F06292" class="ink-thin" />
-      <circle cx="10" cy="24" r="8" fill="#EC407A" class="ink-thin" />
-      <circle cx="26" cy="23" r="8" fill="#F48FB1" class="ink-thin" />
-      <circle cx="18" cy="14" r="7" fill="#F8BBD0" class="ink-thin" />
-    </g>
-    <g transform="translate(534, 412)">
-      <ellipse cx="22" cy="22" rx="8" ry="26" transform="rotate(-35 22 22)" fill="#F8F9FA" class="ink" />
-      <ellipse cx="22" cy="22" rx="4" ry="18" transform="rotate(-35 22 22)" fill="#F8BBD0" />
-      <ellipse cx="32" cy="18" rx="8" ry="25" transform="rotate(-14 32 18)" fill="#FFFFFF" class="ink" />
-      <ellipse cx="72" cy="78" rx="40" ry="26" fill="#F8F9FA" class="ink" />
-      <circle cx="34" cy="54" r="24" fill="#FFFFFF" class="ink" />
-      <circle cx="114" cy="76" r="11" fill="#FFFFFF" class="ink" />
-      <ellipse cx="44" cy="100" rx="15" ry="7" fill="#F1F5F9" class="ink" />
-      <ellipse cx="86" cy="101" rx="16" ry="7" fill="#F1F5F9" class="ink" />
-      <circle cx="22" cy="50" r="2.6" fill="#1E1C1A" />
-      <circle cx="11" cy="56" r="2.8" fill="#F48FB1" />
-    </g>
-    <g transform="translate(632, 512)">
-      <circle cx="8" cy="2" r="14" fill="url(#candleGlow)" />
-      <rect x="2" y="5" width="12" height="5" rx="1" fill="#E5E7EB" class="ink-thin" />
-      <ellipse cx="8" cy="2" rx="2" ry="4" fill="#FFF176" />
-    </g>
-    <g transform="translate(562, 588)">
-      <line x1="14" y1="100" x2="34" y2="66" stroke="#C69C72" stroke-width="5.5" class="ink" />
-      <line x1="62" y1="100" x2="42" y2="66" stroke="#C69C72" stroke-width="5.5" class="ink" />
-      <circle cx="38" cy="46" r="36" fill="#FDF8E8" class="ink" />
-      <circle cx="26" cy="34" r="7" fill="#EFE4C4" />
-      <circle cx="48" cy="52" r="9" fill="#EFE4C4" />
-      <circle cx="32" cy="60" r="5" fill="#EFE4C4" />
-      <circle cx="50" cy="28" r="4.5" fill="#EFE4C4" />
-      <circle cx="20" cy="50" r="4" fill="#EFE4C4" />
-    </g>
-    <g transform="translate(636, 678)">
-      <circle cx="8" cy="2" r="14" fill="url(#candleGlow)" />
-      <rect x="2" y="5" width="12" height="5" rx="1" fill="#E5E7EB" class="ink-thin" />
-      <ellipse cx="8" cy="2" rx="2" ry="4" fill="#FFF176" />
-    </g>
-    <g transform="translate(534, 738)">
-      <rect x="0" y="8" width="10" height="106" transform="rotate(-12 0 114)" fill="#2B6CB0" class="ink" />
-      <rect x="11" y="4" width="11" height="110" transform="rotate(-9 11 114)" fill="#E53E3E" class="ink" />
-      <rect x="23" y="10" width="9" height="104" transform="rotate(-6 23 114)" fill="#ECC94B" class="ink" />
-      <rect x="33" y="2" width="12" height="112" transform="rotate(-3 33 114)" fill="#EDF2F7" class="ink" />
-    </g>
-    <g transform="translate(596, 804)">
-      <polygon points="4,22 28,22 24,48 8,48" fill="#FFFFFF" class="ink" />
-      <path d="M 6 22 Q 2 8 11 14 Q 16 4 21 14 Q 30 8 26 22 Z" fill="#38A169" class="ink-thin" />
-      <circle cx="11" cy="14" r="3.5" fill="#E53E3E" />
-      <circle cx="21" cy="13" r="3.5" fill="#D53F8C" />
-    </g>
-    <g transform="translate(686, 286)">
-      <rect x="0" y="0" width="10" height="109" fill="#4C51BF" class="ink" />
-      <rect x="10" y="4" width="12" height="105" fill="#9AE6B4" class="ink" />
-      <rect x="22" y="2" width="9" height="107" fill="#FAF089" class="ink" />
-      <rect x="31" y="6" width="11" height="103" fill="#FBB6CE" class="ink" />
-    </g>
-    <g transform="translate(734, 338)">
-      <polygon points="6,14 14,2 22,14" fill="#C53030" class="ink" />
-      <polygon points="36,14 44,2 52,14" fill="#C53030" class="ink" />
-      <rect x="4" y="12" width="50" height="45" rx="10" fill="#E53E3E" class="ink" />
-      <path d="M 4 34 Q 18 25 29 38 Q 40 25 54 34 L 54 48 Q 54 57 44 57 L 14 57 Q 4 57 4 48 Z" fill="#FFF5F5" class="ink-thin" />
-      <circle cx="18" cy="28" r="4" fill="#1A202C" />
-      <circle cx="18" cy="28" r="1.5" fill="#FFFFFF" />
-      <circle cx="40" cy="28" r="4" fill="#1A202C" />
-      <circle cx="40" cy="28" r="1.5" fill="#FFFFFF" />
-      <circle cx="29" cy="36" r="3" fill="#1A202C" />
-    </g>
-    <g transform="translate(744, 385)">
-      <circle cx="8" cy="2" r="12" fill="url(#candleGlow)" />
-      <rect x="2" y="5" width="12" height="5" rx="1" fill="#E5E7EB" class="ink-thin" />
-      <ellipse cx="8" cy="2" rx="2" ry="3.5" fill="#FFF176" />
-    </g>
-    <g transform="translate(674, 466)">
-      <rect x="0" y="0" width="22" height="106" rx="2" transform="rotate(-14 11 106)" fill="#4A3525" class="ink" />
-      <text x="12" y="42" font-size="9" font-family="serif" fill="#E2E8F0" transform="rotate(76 12 42)">streport</text>
-      <line x1="8" y1="68" x2="22" y2="65" stroke="#CBD5E0" stroke-width="1.5" />
-      <line x1="10" y1="74" x2="24" y2="71" stroke="#CBD5E0" stroke-width="1.5" />
-    </g>
-    <g transform="translate(730, 514)">
-      <ellipse cx="18" cy="54" rx="15" ry="5" fill="#CBD5E0" class="ink-thin" />
-      <path d="M 8 52 Q 8 30 18 26 Q 28 30 28 52 Z" fill="#90CDF4" class="ink-thin" />
-      <path d="M 10 52 L 26 36 L 28 52 Z" fill="#F687B3" />
-      <circle cx="18" cy="18" r="7" fill="#FBD38D" class="ink-thin" />
-      <path d="M 13 13 Q 18 6 23 13" fill="#2D3748" />
-    </g>
-    <g transform="translate(716, 562)">
-      <circle cx="8" cy="2" r="12" fill="url(#candleGlow)" />
-      <rect x="2" y="5" width="12" height="5" rx="1" fill="#E5E7EB" class="ink-thin" />
-      <ellipse cx="8" cy="2" rx="2" ry="3.5" fill="#FFF176" />
-    </g>
-    <g transform="translate(674, 632)">
-      <rect x="0" y="4" width="10" height="100" fill="#C53030" class="ink" />
-      <rect x="10" y="0" width="11" height="104" fill="#2D3748" class="ink" />
-      <rect x="21" y="6" width="9" height="98" fill="#D69E2E" class="ink" />
-      <rect x="30" y="2" width="10" height="102" fill="#319795" class="ink" />
-    </g>
-    <g transform="translate(732, 686)">
-      <polygon points="4,22 28,22 24,50 8,50" fill="#FFFFFF" class="ink" />
-      <path d="M 6 22 Q 2 8 11 14 Q 16 4 21 14 Q 30 8 26 22 Z" fill="#38A169" class="ink-thin" />
-      <circle cx="16" cy="11" r="4" fill="#D53F8C" />
-    </g>
-    <g transform="translate(718, 726)">
-      <circle cx="8" cy="2" r="12" fill="url(#candleGlow)" />
-      <rect x="2" y="5" width="12" height="5" rx="1" fill="#E5E7EB" class="ink-thin" />
-      <ellipse cx="8" cy="2" rx="2" ry="3.5" fill="#FFF176" />
-    </g>
-    <g transform="translate(668, 766)">
-      <ellipse cx="26" cy="80" rx="22" ry="6" fill="#CBD5E0" class="ink-thin" />
-      <path d="M 6 78 Q 4 34 26 30 Q 48 34 46 78 Z" fill="#FFFFFF" fill-opacity="0.45" class="ink" />
-      <circle cx="26" cy="24" r="5" fill="#EDF2F7" class="ink" />
-    </g>
-    <g transform="translate(728, 796)">
-      <polygon points="4,24 32,24 27,56 9,56" fill="#FFFFFF" class="ink" />
-      <path d="M 6 24 Q 0 10 12 15 Q 18 4 24 15 Q 36 10 30 24 Z" fill="#2F855A" class="ink-thin" />
-      <circle cx="11" cy="13" r="4.5" fill="#6B46C1" />
-      <circle cx="20" cy="10" r="5" fill="#805AD5" />
-      <circle cx="26" cy="15" r="4" fill="#9F7AEA" />
-    </g>
-    <g transform="translate(712, 842)">
-      <circle cx="8" cy="2" r="12" fill="url(#candleGlow)" />
-      <rect x="2" y="5" width="12" height="5" rx="1" fill="#E5E7EB" class="ink-thin" />
-      <ellipse cx="8" cy="2" rx="2" ry="3.5" fill="#FFF176" />
-    </g>
-  </g>
-
-  
-  <g id="desk">
-    <rect x="200" y="632" width="280" height="260" fill="#D49B22" opacity="0.42" />
-    <rect x="200" y="742" width="280" height="114" fill="#EBEEF2" class="ink" />
-    <rect x="462" y="632" width="18" height="295" fill="#DCE0E6" class="ink" />
-    <rect x="480" y="636" width="54" height="390" fill="#FFFFFF" class="ink" />
-    <rect x="474" y="636" width="6" height="390" fill="#E2E6EC" class="ink" />
-    <polygon points="180,595 516,588 560,624 205,634" fill="#FFFFFF" class="ink" />
-    <polygon points="205,634 560,624 560,636 205,646" fill="#F1F4F8" class="ink" />
-  </g>
-
-  
-  <g id="desk-setup">
-    <g transform="translate(466, 490)">
-      <rect x="0" y="0" width="72" height="96" rx="2" fill="#26282C" class="ink" />
-      <rect x="6" y="6" width="60" height="84" fill="#2B3A67" class="ink-thin" />
-      <circle cx="36" cy="44" r="22" fill="none" stroke="#F6AD55" stroke-width="1.5" stroke-dasharray="3,3" />
-      <circle cx="36" cy="44" r="15" fill="#63B3ED" />
-      <path d="M 20 90 Q 20 60 36 60 Q 52 60 52 90 Z" fill="#ED8936" />
-      <path d="M 26 28 Q 36 16 46 28" fill="#F6E05E" />
-      <ellipse cx="42" cy="18" rx="5" ry="9" transform="rotate(20 42 18)" fill="#38B2AC" />
+    <g transform="translate(48, 120)">
+      
+      <rect x="-8" y="8" width="196" height="390" rx="6" fill="#D49B22" opacity="0.45" />
+      
+      <rect x="0" y="0" width="192" height="384" rx="4" fill="#FFFFFF" class="ink" />
+      
+      <rect x="12" y="12" width="168" height="360" fill="url(#windowSky)" class="ink-thin" />
+      
+      <g class="cloud-float" fill="#FFFFFF" opacity="0.85">
+        <circle cx="52" cy="74" r="18" />
+        <circle cx="72" cy="70" r="22" />
+        <circle cx="94" cy="76" r="16" />
+        <circle cx="132" cy="128" r="14" />
+        <circle cx="148" cy="126" r="17" />
+      </g>
+      
+      <path d="M 12 315 Q 48 275 88 308 Q 134 268 180 302 L 180 372 L 12 372 Z" fill="#A7F3D0" opacity="0.7" />
+      <path d="M 12 335 Q 64 298 112 332 Q 148 305 180 328 L 180 372 L 12 372 Z" fill="#6EE7B7" opacity="0.65" />
+      
+      <rect x="91" y="12" width="10" height="360" fill="#FFFFFF" class="ink-thin" />
+      <rect x="12" y="132" width="168" height="10" fill="#FFFFFF" class="ink-thin" />
+      <rect x="12" y="252" width="168" height="10" fill="#FFFFFF" class="ink-thin" />
+      
+      <rect x="-10" y="380" width="212" height="14" rx="3" fill="#FFFFFF" class="ink" />
     </g>
 
     
-    <g transform="translate(172, 394)">
-      <rect x="0" y="0" width="186" height="126" rx="6" fill="#22252A" class="ink" />
-      <rect x="8" y="8" width="170" height="108" rx="2" fill="url(#screenBg)" class="ink-thin" />
-      <rect x="8" y="8" width="24" height="108" fill="#161A22" />
-      <line x1="32" y1="8" x2="32" y2="116" stroke="#2D333F" stroke-width="1" />
-      <g stroke="#64748B" stroke-width="1.8" stroke-linecap="round">
-        <line x1="12" y1="18" x2="24" y2="18" />
-        <line x1="14" y1="24" x2="26" y2="24" />
-        <line x1="14" y1="30" x2="22" y2="30" />
-        <line x1="14" y1="36" x2="27" y2="36" />
-        <line x1="12" y1="44" x2="23" y2="44" />
-        <line x1="14" y1="50" x2="25" y2="50" />
-      </g>
-      <g stroke-width="2.2" stroke-linecap="round">
-        <line x1="38" y1="20" x2="64" y2="20" stroke="#F472B6" />
-        <line x1="69" y1="20" x2="98" y2="20" stroke="#38BDF8" />
-        <line x1="44" y1="28" x2="78" y2="28" stroke="#4ADE80" />
-        <line x1="83" y1="28" x2="122" y2="28" stroke="#FACC15" />
-        <line x1="50" y1="36" x2="94" y2="36" stroke="#C084FC" />
-        <line x1="99" y1="36" x2="136" y2="36" stroke="#FB923C" />
-        <line x1="50" y1="44" x2="80" y2="44" stroke="#38BDF8" />
-        <line x1="85" y1="44" x2="145" y2="44" stroke="#E2E8F0" />
-        <line x1="44" y1="52" x2="66" y2="52" stroke="#F472B6" />
-        <line x1="38" y1="62" x2="72" y2="62" stroke="#4ADE80" />
-        <line x1="77" y1="62" x2="118" y2="62" stroke="#38BDF8" />
-        <line x1="44" y1="70" x2="104" y2="70" stroke="#FACC15" />
-        <line x1="50" y1="78" x2="88" y2="78" stroke="#C084FC" />
-        <line x1="93" y1="78" x2="138" y2="78" stroke="#F472B6" />
-        <line x1="44" y1="86" x2="76" y2="86" stroke="#4ADE80" />
-        <line x1="38" y1="94" x2="58" y2="94" stroke="#38BDF8" />
-        <line x1="63" y1="91" x2="63" y2="97" stroke="#FFFFFF" stroke-width="2" class="cursor-blink" />
-      </g>
-      <polygon points="0,126 186,126 196,198 -14,198" fill="#2A2D34" class="ink" />
-      <polygon points="8,134 178,134 184,168 0,168" fill="#181A1F" class="ink-thin" />
-      <g stroke="#3F4450" stroke-width="1.2">
-        <line x1="6" y1="140" x2="179" y2="140" />
-        <line x1="5" y1="146" x2="180" y2="146" />
-        <line x1="4" y1="152" x2="181" y2="152" />
-        <line x1="3" y1="158" x2="182" y2="158" />
-        <line x1="25" y1="134" x2="22" y2="168" />
-        <line x1="45" y1="134" x2="43" y2="168" />
-        <line x1="65" y1="134" x2="64" y2="168" />
-        <line x1="85" y1="134" x2="85" y2="168" />
-        <line x1="105" y1="134" x2="106" y2="168" />
-        <line x1="125" y1="134" x2="127" y2="168" />
-        <line x1="145" y1="134" x2="148" y2="168" />
-      </g>
-      <rect x="64" y="173" width="54" height="19" rx="2" fill="#22252A" class="ink-thin" />
+    <g transform="translate(264, 155)">
+      <rect x="-4" y="4" width="66" height="84" rx="2" fill="#D49B22" opacity="0.4" />
+      <rect x="0" y="0" width="64" height="82" rx="2" fill="#FFFFFF" class="ink" />
+      <rect x="7" y="7" width="50" height="68" fill="#FFFBEB" class="ink-thin" />
+      <circle cx="32" cy="34" r="14" fill="#FBBF24" />
+      <path d="M 12 68 Q 32 46 52 68 Z" fill="#F472B6" opacity="0.8" />
     </g>
 
-    <polygon points="364,600 476,598 484,618 372,621" fill="#262930" class="ink" />
-    <path d="M 398 598 Q 374 566 392 566 Q 406 566 408 594" fill="none" class="ink-thin" />
-    <path d="M 418 598 Q 412 562 432 562 Q 448 562 446 594" fill="none" class="ink-thin" />
+    
+    <g transform="translate(52, 625)">
+      
+      <ellipse cx="68" cy="282" rx="64" ry="16" fill="#CBD5E1" opacity="0.7" />
+      
+      <line x1="34" y1="215" x2="24" y2="282" stroke="#8C5332" stroke-width="7" class="ink" />
+      <line x1="102" y1="215" x2="112" y2="282" stroke="#8C5332" stroke-width="7" class="ink" />
+      <line x1="28" y1="246" x2="108" y2="246" stroke="#8C5332" stroke-width="6" class="ink" />
+      
+      <path d="M 24 148 L 112 148 L 102 224 Q 68 234 34 224 Z" fill="#FFFFFF" class="ink" />
+      <rect x="20" y="140" width="96" height="12" rx="4" fill="#F8FAFC" class="ink" />
+      
+      <g>
+        
+        <path d="M 68 142 Q 44 92 22 68" fill="none" stroke="#2F855A" stroke-width="4" class="ink-thin" />
+        <path d="M 68 142 Q 66 78 68 32" fill="none" stroke="#2F855A" stroke-width="4" class="ink-thin" />
+        <path d="M 68 142 Q 96 90 122 64" fill="none" stroke="#2F855A" stroke-width="4" class="ink-thin" />
+        <path d="M 68 142 Q 36 116 14 112" fill="none" stroke="#276749" stroke-width="3.5" class="ink-thin" />
+        <path d="M 68 142 Q 102 114 128 108" fill="none" stroke="#276749" stroke-width="3.5" class="ink-thin" />
 
-    <g transform="translate(500, 560)">
-      <polygon points="4,12 36,12 32,56 8,56" fill="#FFFFFF" class="ink" />
-      <polygon points="6,24 34,24 32,44 8,44" fill="#E6CCB2" class="ink-thin" />
-      <path d="M 20 32 C 20 29, 15 29, 15 33 C 15 36, 20 39, 20 39 C 20 39, 25 36, 25 33 C 25 29, 20 29, 20 32 Z" fill="#C69C72" />
-      <rect x="1" y="5" width="38" height="7" rx="2" fill="#F8FAFC" class="ink" />
-      <rect x="4" y="0" width="32" height="5" rx="1.5" fill="#EDF2F7" class="ink" />
+        
+        <ellipse cx="22" cy="64" rx="24" ry="15" transform="rotate(-32 22 64)" fill="#38A169" class="ink" />
+        <ellipse cx="68" cy="28" rx="18" ry="28" fill="#48BB78" class="ink" />
+        <ellipse cx="122" cy="60" rx="24" ry="15" transform="rotate(32 122 60)" fill="#38A169" class="ink" />
+        <ellipse cx="14" cy="110" rx="20" ry="12" transform="rotate(-14 14 110)" fill="#2F855A" class="ink" />
+        <ellipse cx="126" cy="106" rx="20" ry="12" transform="rotate(14 126 106)" fill="#2F855A" class="ink" />
+      </g>
     </g>
   </g>
 
   
-  <ellipse cx="215" cy="1008" rx="220" ry="62" fill="#F8C8D4" stroke="#E8A5B8" stroke-width="2" stroke-dasharray="6,4" />
+  
+  
+  <g transform="translate(320, 0)">
+    
+    <ellipse cx="278" cy="235" rx="230" ry="155" fill="url(#neonWallWash)" />
+
+    
+    <g transform="translate(278, 180)">
+      <g text-anchor="middle" font-family="&#39;Segoe UI&#39;, &#39;Helvetica Neue&#39;, Arial, sans-serif">
+        <g filter="url(#neonGlow)">
+          <text x="0" y="15" font-size="50" font-weight="400" letter-spacing="5" fill="#00F0FF" stroke="#00F0FF" stroke-width="2.5">THE</text>
+          <text x="0" y="160" font-size="50" font-weight="400" letter-spacing="4" fill="#00F0FF" stroke="#00F0FF" stroke-width="2.5">STATION</text>
+        </g>
+        <text x="0" y="15" font-size="50" font-weight="400" letter-spacing="5" fill="#E8FFFF">THE</text>
+        <text x="0" y="160" font-size="50" font-weight="400" letter-spacing="4" fill="#E8FFFF">STATION</text>
+      </g>
+      <g text-anchor="middle" font-family="&#39;Segoe UI&#39;, &#39;Helvetica Neue&#39;, Arial, sans-serif">
+        <g filter="url(#neonGlow)">
+          <text x="0" y="88" font-size="62" font-weight="500" letter-spacing="3" fill="#FF38A8" stroke="#FF38A8" stroke-width="2.8">&lt;CODE/&gt;</text>
+        </g>
+        <text x="0" y="88" font-size="62" font-weight="500" letter-spacing="3" fill="#FFEAF6">&lt;CODE/&gt;</text>
+      </g>
+    </g>
+
+    
+    <g id="bookshelf">
+      <polygon points="525,318 542,300 542,970 525,970" fill="#D49B22" opacity="0.55" />
+      <rect x="542" y="348" width="118" height="622" fill="#D8A024" opacity="0.4" />
+      <rect x="668" y="395" width="95" height="575" fill="#D8A024" opacity="0.4" />
+      <rect x="542" y="310" width="11" height="665" fill="#F8F9FA" class="ink" />
+      <rect x="662" y="246" width="12" height="729" fill="#FFFFFF" class="ink" />
+      <polygon points="674,246 686,252 686,975 674,975" fill="#E4E7EC" class="ink" />
+      <rect x="762" y="395" width="11" height="580" fill="#F5F7FA" class="ink" />
+      <rect x="542" y="352" width="120" height="10" fill="#FFFFFF" class="ink" />
+      <rect x="542" y="522" width="120" height="10" fill="#FFFFFF" class="ink" />
+      <rect x="542" y="688" width="120" height="10" fill="#FFFFFF" class="ink" />
+      <rect x="542" y="852" width="231" height="11" fill="#FFFFFF" class="ink" />
+      <rect x="542" y="936" width="231" height="39" fill="#F4F6F9" class="ink" />
+      <rect x="586" y="863" width="144" height="73" fill="#F7C948" class="ink" />
+      <rect x="686" y="395" width="108" height="10" fill="#FFFFFF" class="ink" />
+      <rect x="786" y="352" width="8" height="43" fill="#FFFFFF" class="ink" />
+      <rect x="686" y="572" width="108" height="10" fill="#FFFFFF" class="ink" />
+      <rect x="786" y="528" width="8" height="44" fill="#FFFFFF" class="ink" />
+      <rect x="686" y="736" width="102" height="10" fill="#FFFFFF" class="ink" />
+      <rect x="780" y="694" width="8" height="42" fill="#FFFFFF" class="ink" />
+
+      
+      <g transform="translate(562, 274)">
+        <path d="M 10 78 L 10 50 Q 10 32 28 32 L 46 32 Q 56 32 56 48 L 56 78 L 46 78 L 46 60 L 24 60 L 24 78 Z" fill="#8C5332" class="ink" />
+        <path d="M 52 36 Q 68 28 65 8 Q 62 0 56 6 Q 55 22 46 26" fill="none" stroke="#8C5332" stroke-width="7" stroke-linecap="round" />
+        <path d="M 52 36 Q 68 28 65 8 Q 62 0 56 6 Q 55 22 46 26" fill="none" class="ink" />
+        <path d="M 38 35 Q 48 35 46 50 Q 38 50 38 35 Z" fill="#A46642" class="ink-thin" />
+        <circle cx="52" cy="34" r="2" fill="#1E1C1A" />
+      </g>
+      <g transform="translate(566, 342)">
+        <circle cx="7" cy="2" r="12" fill="url(#candleGlow)" />
+        <rect x="2" y="5" width="10" height="5" rx="1" fill="#E5E7EB" class="ink-thin" />
+        <ellipse cx="7" cy="2" rx="2" ry="3.5" fill="#FFF176" />
+      </g>
+      <g transform="translate(624, 294)">
+        <polygon points="4,28 32,28 27,58 9,58" fill="#F8FAFC" class="ink" />
+        <circle cx="18" cy="20" r="11" fill="#F06292" class="ink-thin" />
+        <circle cx="10" cy="24" r="8" fill="#EC407A" class="ink-thin" />
+        <circle cx="26" cy="23" r="8" fill="#F48FB1" class="ink-thin" />
+        <circle cx="18" cy="14" r="7" fill="#F8BBD0" class="ink-thin" />
+      </g>
+      <g transform="translate(534, 412)">
+        <ellipse cx="22" cy="22" rx="8" ry="26" transform="rotate(-35 22 22)" fill="#F8F9FA" class="ink" />
+        <ellipse cx="22" cy="22" rx="4" ry="18" transform="rotate(-35 22 22)" fill="#F8BBD0" />
+        <ellipse cx="32" cy="18" rx="8" ry="25" transform="rotate(-14 32 18)" fill="#FFFFFF" class="ink" />
+        <ellipse cx="72" cy="78" rx="40" ry="26" fill="#F8F9FA" class="ink" />
+        <circle cx="34" cy="54" r="24" fill="#FFFFFF" class="ink" />
+        <circle cx="114" cy="76" r="11" fill="#FFFFFF" class="ink" />
+        <ellipse cx="44" cy="100" rx="15" ry="7" fill="#F1F5F9" class="ink" />
+        <ellipse cx="86" cy="101" rx="16" ry="7" fill="#F1F5F9" class="ink" />
+        <circle cx="22" cy="50" r="2.6" fill="#1E1C1A" />
+        <circle cx="11" cy="56" r="2.8" fill="#F48FB1" />
+      </g>
+      <g transform="translate(632, 512)">
+        <circle cx="8" cy="2" r="14" fill="url(#candleGlow)" />
+        <rect x="2" y="5" width="12" height="5" rx="1" fill="#E5E7EB" class="ink-thin" />
+        <ellipse cx="8" cy="2" rx="2" ry="4" fill="#FFF176" />
+      </g>
+      <g transform="translate(562, 588)">
+        <line x1="14" y1="100" x2="34" y2="66" stroke="#C69C72" stroke-width="5.5" class="ink" />
+        <line x1="62" y1="100" x2="42" y2="66" stroke="#C69C72" stroke-width="5.5" class="ink" />
+        <circle cx="38" cy="46" r="36" fill="#FDF8E8" class="ink" />
+        <circle cx="26" cy="34" r="7" fill="#EFE4C4" />
+        <circle cx="48" cy="52" r="9" fill="#EFE4C4" />
+        <circle cx="32" cy="60" r="5" fill="#EFE4C4" />
+        <circle cx="50" cy="28" r="4.5" fill="#EFE4C4" />
+        <circle cx="20" cy="50" r="4" fill="#EFE4C4" />
+      </g>
+      <g transform="translate(636, 678)">
+        <circle cx="8" cy="2" r="14" fill="url(#candleGlow)" />
+        <rect x="2" y="5" width="12" height="5" rx="1" fill="#E5E7EB" class="ink-thin" />
+        <ellipse cx="8" cy="2" rx="2" ry="4" fill="#FFF176" />
+      </g>
+      <g transform="translate(534, 738)">
+        <rect x="0" y="8" width="10" height="106" transform="rotate(-12 0 114)" fill="#2B6CB0" class="ink" />
+        <rect x="11" y="4" width="11" height="110" transform="rotate(-9 11 114)" fill="#E53E3E" class="ink" />
+        <rect x="23" y="10" width="9" height="104" transform="rotate(-6 23 114)" fill="#ECC94B" class="ink" />
+        <rect x="33" y="2" width="12" height="112" transform="rotate(-3 33 114)" fill="#EDF2F7" class="ink" />
+      </g>
+      <g transform="translate(596, 804)">
+        <polygon points="4,22 28,22 24,48 8,48" fill="#FFFFFF" class="ink" />
+        <path d="M 6 22 Q 2 8 11 14 Q 16 4 21 14 Q 30 8 26 22 Z" fill="#38A169" class="ink-thin" />
+        <circle cx="11" cy="14" r="3.5" fill="#E53E3E" />
+        <circle cx="21" cy="13" r="3.5" fill="#D53F8C" />
+      </g>
+      <g transform="translate(686, 286)">
+        <rect x="0" y="0" width="10" height="109" fill="#4C51BF" class="ink" />
+        <rect x="10" y="4" width="12" height="105" fill="#9AE6B4" class="ink" />
+        <rect x="22" y="2" width="9" height="107" fill="#FAF089" class="ink" />
+        <rect x="31" y="6" width="11" height="103" fill="#FBB6CE" class="ink" />
+      </g>
+      <g transform="translate(734, 338)">
+        <polygon points="6,14 14,2 22,14" fill="#C53030" class="ink" />
+        <polygon points="36,14 44,2 52,14" fill="#C53030" class="ink" />
+        <rect x="4" y="12" width="50" height="45" rx="10" fill="#E53E3E" class="ink" />
+        <path d="M 4 34 Q 18 25 29 38 Q 40 25 54 34 L 54 48 Q 54 57 44 57 L 14 57 Q 4 57 4 48 Z" fill="#FFF5F5" class="ink-thin" />
+        <circle cx="18" cy="28" r="4" fill="#1A202C" />
+        <circle cx="18" cy="28" r="1.5" fill="#FFFFFF" />
+        <circle cx="40" cy="28" r="4" fill="#1A202C" />
+        <circle cx="40" cy="28" r="1.5" fill="#FFFFFF" />
+        <circle cx="29" cy="36" r="3" fill="#1A202C" />
+      </g>
+      <g transform="translate(744, 385)">
+        <circle cx="8" cy="2" r="12" fill="url(#candleGlow)" />
+        <rect x="2" y="5" width="12" height="5" rx="1" fill="#E5E7EB" class="ink-thin" />
+        <ellipse cx="8" cy="2" rx="2" ry="3.5" fill="#FFF176" />
+      </g>
+      <g transform="translate(674, 466)">
+        <rect x="0" y="0" width="22" height="106" rx="2" transform="rotate(-14 11 106)" fill="#4A3525" class="ink" />
+        <text x="12" y="42" font-size="9" font-family="serif" fill="#E2E8F0" transform="rotate(76 12 42)">streport</text>
+        <line x1="8" y1="68" x2="22" y2="65" stroke="#CBD5E0" stroke-width="1.5" />
+        <line x1="10" y1="74" x2="24" y2="71" stroke="#CBD5E0" stroke-width="1.5" />
+      </g>
+      <g transform="translate(730, 514)">
+        <ellipse cx="18" cy="54" rx="15" ry="5" fill="#CBD5E0" class="ink-thin" />
+        <path d="M 8 52 Q 8 30 18 26 Q 28 30 28 52 Z" fill="#90CDF4" class="ink-thin" />
+        <path d="M 10 52 L 26 36 L 28 52 Z" fill="#F687B3" />
+        <circle cx="18" cy="18" r="7" fill="#FBD38D" class="ink-thin" />
+        <path d="M 13 13 Q 18 6 23 13" fill="#2D3748" />
+      </g>
+      <g transform="translate(716, 562)">
+        <circle cx="8" cy="2" r="12" fill="url(#candleGlow)" />
+        <rect x="2" y="5" width="12" height="5" rx="1" fill="#E5E7EB" class="ink-thin" />
+        <ellipse cx="8" cy="2" rx="2" ry="3.5" fill="#FFF176" />
+      </g>
+      <g transform="translate(674, 632)">
+        <rect x="0" y="4" width="10" height="100" fill="#C53030" class="ink" />
+        <rect x="10" y="0" width="11" height="104" fill="#2D3748" class="ink" />
+        <rect x="21" y="6" width="9" height="98" fill="#D69E2E" class="ink" />
+        <rect x="30" y="2" width="10" height="102" fill="#319795" class="ink" />
+      </g>
+      <g transform="translate(732, 686)">
+        <polygon points="4,22 28,22 24,50 8,50" fill="#FFFFFF" class="ink" />
+        <path d="M 6 22 Q 2 8 11 14 Q 16 4 21 14 Q 30 8 26 22 Z" fill="#38A169" class="ink-thin" />
+        <circle cx="16" cy="11" r="4" fill="#D53F8C" />
+      </g>
+      <g transform="translate(718, 726)">
+        <circle cx="8" cy="2" r="12" fill="url(#candleGlow)" />
+        <rect x="2" y="5" width="12" height="5" rx="1" fill="#E5E7EB" class="ink-thin" />
+        <ellipse cx="8" cy="2" rx="2" ry="3.5" fill="#FFF176" />
+      </g>
+      <g transform="translate(668, 766)">
+        <ellipse cx="26" cy="80" rx="22" ry="6" fill="#CBD5E0" class="ink-thin" />
+        <path d="M 6 78 Q 4 34 26 30 Q 48 34 46 78 Z" fill="#FFFFFF" fill-opacity="0.45" class="ink" />
+        <circle cx="26" cy="24" r="5" fill="#EDF2F7" class="ink" />
+      </g>
+      <g transform="translate(728, 796)">
+        <polygon points="4,24 32,24 27,56 9,56" fill="#FFFFFF" class="ink" />
+        <path d="M 6 24 Q 0 10 12 15 Q 18 4 24 15 Q 36 10 30 24 Z" fill="#2F855A" class="ink-thin" />
+        <circle cx="11" cy="13" r="4.5" fill="#6B46C1" />
+        <circle cx="20" cy="10" r="5" fill="#805AD5" />
+        <circle cx="26" cy="15" r="4" fill="#9F7AEA" />
+      </g>
+      <g transform="translate(712, 842)">
+        <circle cx="8" cy="2" r="12" fill="url(#candleGlow)" />
+        <rect x="2" y="5" width="12" height="5" rx="1" fill="#E5E7EB" class="ink-thin" />
+        <ellipse cx="8" cy="2" rx="2" ry="3.5" fill="#FFF176" />
+      </g>
+    </g>
+
+    
+    <g id="desk">
+      <rect x="200" y="632" width="280" height="260" fill="#D49B22" opacity="0.42" />
+      <rect x="200" y="742" width="280" height="114" fill="#EBEEF2" class="ink" />
+      <rect x="462" y="632" width="18" height="295" fill="#DCE0E6" class="ink" />
+      <rect x="480" y="636" width="54" height="390" fill="#FFFFFF" class="ink" />
+      <rect x="474" y="636" width="6" height="390" fill="#E2E6EC" class="ink" />
+      <polygon points="180,595 516,588 560,624 205,634" fill="#FFFFFF" class="ink" />
+      <polygon points="205,634 560,624 560,636 205,646" fill="#F1F4F8" class="ink" />
+    </g>
+
+    
+    <g id="desk-setup">
+      <g transform="translate(466, 490)">
+        <rect x="0" y="0" width="72" height="96" rx="2" fill="#26282C" class="ink" />
+        <rect x="6" y="6" width="60" height="84" fill="#2B3A67" class="ink-thin" />
+        <circle cx="36" cy="44" r="22" fill="none" stroke="#F6AD55" stroke-width="1.5" stroke-dasharray="3,3" />
+        <circle cx="36" cy="44" r="15" fill="#63B3ED" />
+        <path d="M 20 90 Q 20 60 36 60 Q 52 60 52 90 Z" fill="#ED8936" />
+        <path d="M 26 28 Q 36 16 46 28" fill="#F6E05E" />
+        <ellipse cx="42" cy="18" rx="5" ry="9" transform="rotate(20 42 18)" fill="#38B2AC" />
+      </g>
+
+      
+      <g transform="translate(172, 394)">
+        <rect x="0" y="0" width="186" height="126" rx="6" fill="#22252A" class="ink" />
+        <rect x="8" y="8" width="170" height="108" rx="2" fill="url(#screenBg)" class="ink-thin" />
+        <rect x="8" y="8" width="24" height="108" fill="#161A22" />
+        <line x1="32" y1="8" x2="32" y2="116" stroke="#2D333F" stroke-width="1" />
+        <g stroke="#64748B" stroke-width="1.8" stroke-linecap="round">
+          <line x1="12" y1="18" x2="24" y2="18" />
+          <line x1="14" y1="24" x2="26" y2="24" />
+          <line x1="14" y1="30" x2="22" y2="30" />
+          <line x1="14" y1="36" x2="27" y2="36" />
+          <line x1="12" y1="44" x2="23" y2="44" />
+          <line x1="14" y1="50" x2="25" y2="50" />
+        </g>
+        <g stroke-width="2.2" stroke-linecap="round">
+          <line x1="38" y1="20" x2="64" y2="20" stroke="#F472B6" />
+          <line x1="69" y1="20" x2="98" y2="20" stroke="#38BDF8" />
+          <line x1="44" y1="28" x2="78" y2="28" stroke="#4ADE80" />
+          <line x1="83" y1="28" x2="122" y2="28" stroke="#FACC15" />
+          <line x1="50" y1="36" x2="94" y2="36" stroke="#C084FC" />
+          <line x1="99" y1="36" x2="136" y2="36" stroke="#FB923C" />
+          <line x1="50" y1="44" x2="80" y2="44" stroke="#38BDF8" />
+          <line x1="85" y1="44" x2="145" y2="44" stroke="#E2E8F0" />
+          <line x1="44" y1="52" x2="66" y2="52" stroke="#F472B6" />
+          <line x1="38" y1="62" x2="72" y2="62" stroke="#4ADE80" />
+          <line x1="77" y1="62" x2="118" y2="62" stroke="#38BDF8" />
+          <line x1="44" y1="70" x2="104" y2="70" stroke="#FACC15" />
+          <line x1="50" y1="78" x2="88" y2="78" stroke="#C084FC" />
+          <line x1="93" y1="78" x2="138" y2="78" stroke="#F472B6" />
+          <line x1="44" y1="86" x2="76" y2="86" stroke="#4ADE80" />
+          <line x1="38" y1="94" x2="58" y2="94" stroke="#38BDF8" />
+          <line x1="63" y1="91" x2="63" y2="97" stroke="#FFFFFF" stroke-width="2" class="cursor-blink" />
+        </g>
+        <polygon points="0,126 186,126 196,198 -14,198" fill="#2A2D34" class="ink" />
+        <polygon points="8,134 178,134 184,168 0,168" fill="#181A1F" class="ink-thin" />
+        <g stroke="#3F4450" stroke-width="1.2">
+          <line x1="6" y1="140" x2="179" y2="140" />
+          <line x1="5" y1="146" x2="180" y2="146" />
+          <line x1="4" y1="152" x2="181" y2="152" />
+          <line x1="3" y1="158" x2="182" y2="158" />
+          <line x1="25" y1="134" x2="22" y2="168" />
+          <line x1="45" y1="134" x2="43" y2="168" />
+          <line x1="65" y1="134" x2="64" y2="168" />
+          <line x1="85" y1="134" x2="85" y2="168" />
+          <line x1="105" y1="134" x2="106" y2="168" />
+          <line x1="125" y1="134" x2="127" y2="168" />
+          <line x1="145" y1="134" x2="148" y2="168" />
+        </g>
+        <rect x="64" y="173" width="54" height="19" rx="2" fill="#22252A" class="ink-thin" />
+      </g>
+
+      <polygon points="364,600 476,598 484,618 372,621" fill="#262930" class="ink" />
+      <path d="M 398 598 Q 374 566 392 566 Q 406 566 408 594" fill="none" class="ink-thin" />
+      <path d="M 418 598 Q 412 562 432 562 Q 448 562 446 594" fill="none" class="ink-thin" />
+
+      <g transform="translate(500, 560)">
+        <polygon points="4,12 36,12 32,56 8,56" fill="#FFFFFF" class="ink" />
+        <polygon points="6,24 34,24 32,44 8,44" fill="#E6CCB2" class="ink-thin" />
+        <path d="M 20 32 C 20 29, 15 29, 15 33 C 15 36, 20 39, 20 39 C 20 39, 25 36, 25 33 C 25 29, 20 29, 20 32 Z" fill="#C69C72" />
+        <rect x="1" y="5" width="38" height="7" rx="2" fill="#F8FAFC" class="ink" />
+        <rect x="4" y="0" width="32" height="5" rx="1.5" fill="#EDF2F7" class="ink" />
+      </g>
+    </g>
+
+    
+    <ellipse cx="215" cy="1008" rx="220" ry="62" fill="#F8C8D4" stroke="#E8A5B8" stroke-width="2" stroke-dasharray="6,4" />
+
+    
+    <g id="girl-and-chair">
+      <g id="eames-legs">
+        <polygon points="72,882 86,882 54,1022 42,1022" fill="#C69C72" class="ink" />
+        <polygon points="200,872 214,872 246,1022 234,1022" fill="#B58963" class="ink" />
+        <line x1="78" y1="910" x2="208" y2="910" class="ink" />
+        <line x1="70" y1="948" x2="218" y2="948" class="ink" />
+        <line x1="78" y1="910" x2="218" y2="948" class="ink" />
+        <line x1="208" y1="910" x2="70" y2="948" class="ink" />
+        <line x1="145" y1="885" x2="145" y2="1038" class="ink-bold" />
+        <polygon points="122,892 138,892 128,1045 114,1045" fill="#D4AA80" class="ink" />
+        <polygon points="184,882 200,882 274,1055 260,1055" fill="#C69C72" class="ink" />
+      </g>
+
+      <g id="girl-legs">
+        <path d="M 252 842 L 284 985 L 312 982 L 292 842 Z" fill="#F1C3A7" class="ink" />
+        <path d="M 284 985 L 284 1018 Q 284 1038 312 1038 L 352 1038 Q 362 1036 356 1022 L 314 982 Z" fill="#FFFFFF" class="ink" />
+        <path d="M 284 985 L 314 982 L 320 996 L 284 1002 Z" fill="#90CDF4" class="ink-thin" />
+        <path d="M 284 1026 L 357 1026 L 354 1038 L 284 1038 Z" fill="#EDF2F7" class="ink-thin" />
+        <path d="M 258 708 Q 288 712 312 746 L 408 832 L 392 852 L 278 776 L 252 752 Z" fill="#F4C9AE" class="ink" />
+        <path d="M 405 830 L 444 824 Q 464 822 466 838 Q 466 850 444 864 L 402 890 Q 392 894 388 880 L 392 850 Z" fill="#FFFFFF" class="ink" />
+        <path d="M 392 850 L 405 830 L 418 840 L 406 862 Z" fill="#90CDF4" class="ink-thin" />
+        <path d="M 398 885 L 465 842 L 466 850 L 402 890 Z" fill="#EDF2F7" class="ink-thin" />
+        <line x1="422" y1="830" x2="430" y2="838" class="ink-thin" />
+        <line x1="432" y1="828" x2="440" y2="836" class="ink-thin" />
+      </g>
+
+      <g id="girl-skirt">
+        <path d="M 164 785 L 265 704 Q 294 736 302 828 Q 305 882 288 906 L 246 924 Q 225 872 195 858 Z" fill="url(#skirtGrad)" class="ink" />
+        <path d="M 218 758 Q 246 818 258 914" fill="none" stroke="#6B9AC4" stroke-width="2" />
+        <path d="M 248 734 Q 274 802 282 902" fill="none" stroke="#6B9AC4" stroke-width="2" />
+      </g>
+
+      <g id="eames-shell">
+        <path d="M 42 668 Q 108 648 158 666 Q 192 732 232 752 L 246 756 Q 214 782 204 845 Q 178 904 114 902 L 42 882 Z" fill="url(#chairBlue)" class="ink" />
+        <path d="M 154 672 Q 186 734 226 756 Q 198 784 190 842" fill="none" stroke="#D6E8F8" stroke-width="3" />
+      </g>
+
+      <g id="girl-torso">
+        <g class="anim-left-typing">
+          <path d="M 38 568 Q 98 625 178 588 L 188 612 Q 92 678 14 632 Z" fill="url(#sweaterGrad)" class="ink" />
+          <path d="M 176 588 Q 198 576 218 584 Q 226 588 216 592 L 204 590 L 222 595 Q 226 600 212 601 L 186 608 Z" fill="#F1C3A7" class="ink" />
+        </g>
+        <path d="M 34 552 Q 48 532 96 530 Q 146 530 166 552 L 188 586 Q 108 606 16 584 Z" fill="#F3C7AC" class="ink" />
+        <path d="M 12 582 Q 108 608 194 584 L 244 654 L 226 748 Q 158 785 88 765 L 12 675 Z" fill="url(#sweaterGrad)" class="ink" />
+        <path d="M 6 576 Q 108 604 202 576 L 214 612 Q 108 642 0 612 Z" fill="#E39CA9" class="ink" />
+        <g stroke="#B86B79" stroke-width="1.4">
+          <line x1="20" y1="582" x2="18" y2="615" />
+          <line x1="36" y1="586" x2="35" y2="619" />
+          <line x1="52" y1="590" x2="52" y2="623" />
+          <line x1="68" y1="593" x2="68" y2="626" />
+          <line x1="84" y1="595" x2="84" y2="628" />
+          <line x1="100" y1="596" x2="100" y2="629" />
+          <line x1="116" y1="596" x2="116" y2="629" />
+          <line x1="132" y1="594" x2="133" y2="627" />
+          <line x1="148" y1="591" x2="150" y2="624" />
+          <line x1="164" y1="587" x2="167" y2="620" />
+          <line x1="180" y1="583" x2="184" y2="615" />
+        </g>
+        <g fill="none" stroke="#B86B79" stroke-width="1.3" opacity="0.75">
+          <path d="M 145 645 L 154 652 L 146 660 L 155 668 L 147 676 L 156 684 L 148 692 L 157 700 L 149 708 L 158 716" />
+          <path d="M 172 640 L 181 647 L 173 655 L 182 663 L 174 671 L 183 679 L 175 687 L 184 695 L 176 703 L 185 711" />
+          <path d="M 198 635 L 207 642 L 199 650 L 208 658 L 200 666 L 209 674 L 201 682 L 210 690 L 202 698 L 211 706" />
+        </g>
+        <g class="anim-right-typing">
+          <path d="M 198 588 Q 268 648 352 596 L 366 624 Q 268 708 188 648 Z" fill="url(#sweaterGrad)" class="ink" />
+          <rect x="348" y="594" width="16" height="32" rx="4" transform="rotate(-24 356 610)" fill="#D98E9C" class="ink" />
+          <path d="M 364 598 Q 388 584 414 594 Q 422 600 416 612 L 404 612 L 396 622 L 368 620 Z" fill="#F1C3A7" class="ink" />
+        </g>
+      </g>
+
+      <g id="knit-blanket">
+        <path d="M -8 662 Q 42 642 136 662 Q 152 688 144 762 Q 148 824 142 894 Q 68 912 -8 892 Z" fill="#8DA855" class="ink" />
+        <g fill="#9BB661" stroke="#3D4B22" stroke-width="1.6" stroke-linejoin="round">
+          <ellipse cx="12" cy="686" rx="9" ry="18" transform="rotate(-14 12 686)" />
+          <ellipse cx="26" cy="688" rx="9" ry="18" transform="rotate(14 26 688)" />
+          <ellipse cx="12" cy="718" rx="9" ry="18" transform="rotate(-14 12 718)" />
+          <ellipse cx="26" cy="720" rx="9" ry="18" transform="rotate(14 26 720)" />
+          <ellipse cx="12" cy="750" rx="9" ry="18" transform="rotate(-14 12 750)" />
+          <ellipse cx="26" cy="752" rx="9" ry="18" transform="rotate(14 26 752)" />
+          <ellipse cx="12" cy="782" rx="9" ry="18" transform="rotate(-14 12 782)" />
+          <ellipse cx="26" cy="784" rx="9" ry="18" transform="rotate(14 26 784)" />
+          <ellipse cx="12" cy="814" rx="9" ry="18" transform="rotate(-14 12 814)" />
+          <ellipse cx="26" cy="816" rx="9" ry="18" transform="rotate(14 26 816)" />
+          <ellipse cx="12" cy="846" rx="9" ry="18" transform="rotate(-14 12 846)" />
+          <ellipse cx="26" cy="848" rx="9" ry="18" transform="rotate(14 26 848)" />
+          <ellipse cx="12" cy="878" rx="9" ry="16" transform="rotate(-14 12 878)" />
+          <ellipse cx="26" cy="880" rx="9" ry="16" transform="rotate(14 26 880)" />
+
+          <ellipse cx="48" cy="686" rx="9" ry="18" transform="rotate(-14 48 686)" />
+          <ellipse cx="62" cy="688" rx="9" ry="18" transform="rotate(14 62 688)" />
+          <ellipse cx="48" cy="718" rx="9" ry="18" transform="rotate(-14 48 718)" />
+          <ellipse cx="62" cy="720" rx="9" ry="18" transform="rotate(14 62 720)" />
+          <ellipse cx="48" cy="750" rx="9" ry="18" transform="rotate(-14 48 750)" />
+          <ellipse cx="62" cy="752" rx="9" ry="18" transform="rotate(14 62 752)" />
+          <ellipse cx="48" cy="782" rx="9" ry="18" transform="rotate(-14 48 782)" />
+          <ellipse cx="62" cy="784" rx="9" ry="18" transform="rotate(14 62 784)" />
+          <ellipse cx="48" cy="814" rx="9" ry="18" transform="rotate(-14 48 814)" />
+          <ellipse cx="62" cy="816" rx="9" ry="18" transform="rotate(14 62 816)" />
+          <ellipse cx="48" cy="846" rx="9" ry="18" transform="rotate(-14 48 846)" />
+          <ellipse cx="62" cy="848" rx="9" ry="18" transform="rotate(14 62 848)" />
+          <ellipse cx="48" cy="878" rx="9" ry="16" transform="rotate(-14 48 878)" />
+          <ellipse cx="62" cy="880" rx="9" ry="16" transform="rotate(14 62 880)" />
+
+          <ellipse cx="84" cy="686" rx="9" ry="18" transform="rotate(-14 84 686)" />
+          <ellipse cx="98" cy="688" rx="9" ry="18" transform="rotate(14 98 688)" />
+          <ellipse cx="84" cy="718" rx="9" ry="18" transform="rotate(-14 84 718)" />
+          <ellipse cx="98" cy="720" rx="9" ry="18" transform="rotate(14 98 720)" />
+          <ellipse cx="84" cy="750" rx="9" ry="18" transform="rotate(-14 84 750)" />
+          <ellipse cx="98" cy="752" rx="9" ry="18" transform="rotate(14 98 752)" />
+          <ellipse cx="84" cy="782" rx="9" ry="18" transform="rotate(-14 84 782)" />
+          <ellipse cx="98" cy="784" rx="9" ry="18" transform="rotate(14 98 784)" />
+          <ellipse cx="84" cy="814" rx="9" ry="18" transform="rotate(-14 84 814)" />
+          <ellipse cx="98" cy="816" rx="9" ry="18" transform="rotate(14 98 816)" />
+          <ellipse cx="84" cy="846" rx="9" ry="18" transform="rotate(-14 84 846)" />
+          <ellipse cx="98" cy="848" rx="9" ry="18" transform="rotate(14 98 848)" />
+          <ellipse cx="84" cy="878" rx="9" ry="16" transform="rotate(-14 84 878)" />
+          <ellipse cx="98" cy="880" rx="9" ry="16" transform="rotate(14 98 880)" />
+
+          <ellipse cx="118" cy="688" rx="8" ry="17" transform="rotate(-14 118 688)" />
+          <ellipse cx="131" cy="690" rx="8" ry="17" transform="rotate(14 131 690)" />
+          <ellipse cx="118" cy="720" rx="8" ry="17" transform="rotate(-14 118 720)" />
+          <ellipse cx="131" cy="722" rx="8" ry="17" transform="rotate(14 131 722)" />
+          <ellipse cx="118" cy="752" rx="8" ry="17" transform="rotate(-14 118 752)" />
+          <ellipse cx="131" cy="754" rx="8" ry="17" transform="rotate(14 131 754)" />
+          <ellipse cx="118" cy="784" rx="8" ry="17" transform="rotate(-14 118 784)" />
+          <ellipse cx="131" cy="786" rx="8" ry="17" transform="rotate(14 131 786)" />
+          <ellipse cx="118" cy="816" rx="8" ry="17" transform="rotate(-14 118 816)" />
+          <ellipse cx="131" cy="818" rx="8" ry="17" transform="rotate(14 131 818)" />
+          <ellipse cx="118" cy="848" rx="8" ry="17" transform="rotate(-14 118 848)" />
+          <ellipse cx="131" cy="850" rx="8" ry="17" transform="rotate(14 131 850)" />
+          <ellipse cx="118" cy="878" rx="8" ry="15" transform="rotate(-14 118 878)" />
+          <ellipse cx="131" cy="880" rx="8" ry="15" transform="rotate(14 131 880)" />
+        </g>
+      </g>
+
+      <g id="girl-hair-and-head" class="anim-head">
+        <path d="M 156 446 Q 166 462 162 480 L 146 492 Z" fill="#F3C7AC" class="ink-thin" />
+        <path d="M 162 456 L 166 454" class="ink-thin" />
+        <path d="M 88 372 C 42 376, 16 422, 22 478 C 26 518, 46 544, 88 548 C 132 548, 158 518, 162 472 C 166 418, 136 368, 88 372 Z" fill="#7D6752" class="ink" />
+        <g fill="none" stroke-linecap="round">
+          <path d="M 82 374 C 46 392, 32 442, 48 498 C 58 524, 76 538, 92 544" stroke="#4D3E30" stroke-width="3.5" />
+          <path d="M 94 374 C 128 394, 144 442, 130 498 C 120 524, 104 538, 88 544" stroke="#4D3E30" stroke-width="3.5" />
+          <path d="M 74 382 C 44 408, 38 456, 56 508" stroke="#D8C8B4" stroke-width="3" />
+          <path d="M 104 382 C 134 408, 140 456, 122 508" stroke="#D8C8B4" stroke-width="3" />
+          <path d="M 88 380 C 76 420, 78 465, 88 508" stroke="#BFA992" stroke-width="2.8" />
+          <path d="M 96 385 C 110 425, 108 465, 96 508" stroke="#BFA992" stroke-width="2.8" />
+        </g>
+        <path d="M 32 496 Q 22 528 34 552" fill="none" stroke="#5E4B3B" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M 156 488 Q 168 522 152 548" fill="none" stroke="#5E4B3B" stroke-width="2.2" stroke-linecap="round" />
+
+        <g id="braid">
+          <path d="M 52 512 Q 36 534 54 556 Q 76 566 94 546 Q 82 522 52 512 Z" fill="#8C735B" class="ink" />
+          <path d="M 134 512 Q 148 534 130 556 Q 108 566 90 546 Q 102 522 134 512 Z" fill="#78614B" class="ink" />
+          <path d="M 56 524 Q 72 544 88 546" fill="none" stroke="#DECBB7" stroke-width="2.2" />
+          <path d="M 128 524 Q 112 544 96 546" fill="none" stroke="#DECBB7" stroke-width="2.2" />
+          <path d="M 48 552 Q 34 576 52 598 Q 76 608 94 588 Q 82 564 48 552 Z" fill="#78614B" class="ink" />
+          <path d="M 136 552 Q 150 576 132 598 Q 108 608 90 588 Q 102 564 136 552 Z" fill="#8C735B" class="ink" />
+          <path d="M 52 564 Q 70 586 88 588" fill="none" stroke="#DECBB7" stroke-width="2.2" />
+          <path d="M 130 564 Q 114 586 96 588" fill="none" stroke="#DECBB7" stroke-width="2.2" />
+          <path d="M 52 594 Q 38 618 56 640 Q 78 650 96 630 Q 84 606 52 594 Z" fill="#8C735B" class="ink" />
+          <path d="M 134 594 Q 148 618 130 640 Q 108 650 90 630 Q 102 606 134 594 Z" fill="#78614B" class="ink" />
+          <path d="M 56 606 Q 72 628 88 630" fill="none" stroke="#DECBB7" stroke-width="2.2" />
+          <path d="M 128 606 Q 112 628 96 630" fill="none" stroke="#DECBB7" stroke-width="2.2" />
+          <path d="M 56 636 Q 44 660 62 682 Q 84 692 100 672 Q 88 648 56 636 Z" fill="#78614B" class="ink" />
+          <path d="M 132 636 Q 144 660 126 682 Q 106 692 92 672 Q 104 648 132 636 Z" fill="#8C735B" class="ink" />
+          <path d="M 60 648 Q 76 670 92 672" fill="none" stroke="#DECBB7" stroke-width="2.2" />
+          <path d="M 126 648 Q 112 670 98 672" fill="none" stroke="#DECBB7" stroke-width="2.2" />
+          <path d="M 62 678 Q 52 702 68 722 Q 88 730 104 712 Q 92 690 62 678 Z" fill="#8C735B" class="ink" />
+          <path d="M 128 678 Q 138 702 122 722 Q 104 730 94 712 Q 104 690 128 678 Z" fill="#78614B" class="ink" />
+          <path d="M 80 732 Q 66 778 88 832 Q 112 812 122 768 Q 118 746 108 732 Z" fill="#A68D74" class="ink" />
+          <path d="M 88 742 Q 82 782 90 822" fill="none" stroke="#E2D2C0" stroke-width="2.5" />
+          <path d="M 102 742 Q 106 776 96 816" fill="none" stroke="#5E4B3B" stroke-width="2" />
+        </g>
+
+        <g transform="translate(94, 718)">
+          <path d="M -4 -4 L -28 -16 Q -34 -4 -26 6 L -4 2 Z" fill="#FFFFFF" class="ink" />
+          <path d="M 4 -4 L 28 -14 Q 34 -2 26 8 L 4 2 Z" fill="#FFFFFF" class="ink" />
+          <polygon points="-4,2 -24,52 -10,56 0,6" fill="#F8FAFC" class="ink" />
+          <polygon points="4,2 24,64 10,68 0,6" fill="#FFFFFF" class="ink" />
+          <rect x="-6" y="-5" width="12" height="10" rx="3" fill="#FFFFFF" class="ink" />
+        </g>
+      </g>
+    </g>
+  </g>
 
   
-  <g id="girl-and-chair">
-    <g id="eames-legs">
-      <polygon points="72,882 86,882 54,1022 42,1022" fill="#C69C72" class="ink" />
-      <polygon points="200,872 214,872 246,1022 234,1022" fill="#B58963" class="ink" />
-      <line x1="78" y1="910" x2="208" y2="910" class="ink" />
-      <line x1="70" y1="948" x2="218" y2="948" class="ink" />
-      <line x1="78" y1="910" x2="218" y2="948" class="ink" />
-      <line x1="208" y1="910" x2="70" y2="948" class="ink" />
-      <line x1="145" y1="885" x2="145" y2="1038" class="ink-bold" />
-      <polygon points="122,892 138,892 128,1045 114,1045" fill="#D4AA80" class="ink" />
-      <polygon points="184,882 200,882 274,1055 260,1055" fill="#C69C72" class="ink" />
+  
+  
+  <g id="right-room-extension">
+    
+    <g transform="translate(1152, 165)">
+      <rect x="-6" y="6" width="236" height="184" rx="12" fill="#D49B22" opacity="0.45" />
+      <rect x="0" y="0" width="232" height="180" rx="10" fill="#FFFFFF" class="ink" />
+      
+      <g fill="#CBD5E1">
+        <circle cx="24" cy="24" r="2.5" /><circle cx="48" cy="24" r="2.5" /><circle cx="72" cy="24" r="2.5" /><circle cx="96" cy="24" r="2.5" /><circle cx="120" cy="24" r="2.5" /><circle cx="144" cy="24" r="2.5" /><circle cx="168" cy="24" r="2.5" /><circle cx="192" cy="24" r="2.5" /><circle cx="212" cy="24" r="2.5" />
+        <circle cx="24" cy="156" r="2.5" /><circle cx="48" cy="156" r="2.5" /><circle cx="72" cy="156" r="2.5" /><circle cx="96" cy="156" r="2.5" /><circle cx="120" cy="156" r="2.5" /><circle cx="144" cy="156" r="2.5" /><circle cx="168" cy="156" r="2.5" /><circle cx="192" cy="156" r="2.5" /><circle cx="212" cy="156" r="2.5" />
+      </g>
+      
+      <g transform="translate(22, 36) rotate(-4)">
+        <rect x="0" y="0" width="76" height="68" rx="2" fill="#FEF08A" class="ink-thin" />
+        <circle cx="38" cy="7" r="3.5" fill="#EF4444" />
+        <text x="38" y="30" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="10" font-weight="700" fill="#1E293B" text-anchor="middle">SHIP CODE</text>
+        <line x1="14" y1="42" x2="62" y2="42" stroke="#854D0E" stroke-width="1.5" />
+        <line x1="14" y1="52" x2="50" y2="52" stroke="#854D0E" stroke-width="1.5" />
+      </g>
+      
+      <g transform="translate(124, 42) rotate(3)">
+        <rect x="0" y="0" width="82" height="72" rx="2" fill="#FBCFE8" class="ink-thin" />
+        <circle cx="41" cy="7" r="3.5" fill="#06B6D4" />
+        <text x="41" y="32" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="10" font-weight="700" fill="#831843" text-anchor="middle">COFFEE +</text>
+        <text x="41" y="46" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="10" font-weight="700" fill="#831843" text-anchor="middle">CREATE ✨</text>
+      </g>
+      
+      <rect x="34" y="128" width="164" height="8" rx="2" fill="#E2E8F0" class="ink-thin" />
+      <rect x="46" y="106" width="22" height="22" rx="4" fill="#38BDF8" class="ink-thin" />
+      <circle cx="116" cy="116" r="11" fill="#F472B6" class="ink-thin" />
+      <rect x="158" y="104" width="26" height="24" rx="4" fill="#A78BFA" class="ink-thin" />
     </g>
 
-    <g id="girl-legs">
-      <path d="M 252 842 L 284 985 L 312 982 L 292 842 Z" fill="#F1C3A7" class="ink" />
-      <path d="M 284 985 L 284 1018 Q 284 1038 312 1038 L 352 1038 Q 362 1036 356 1022 L 314 982 Z" fill="#FFFFFF" class="ink" />
-      <path d="M 284 985 L 314 982 L 320 996 L 284 1002 Z" fill="#90CDF4" class="ink-thin" />
-      <path d="M 284 1026 L 357 1026 L 354 1038 L 284 1038 Z" fill="#EDF2F7" class="ink-thin" />
-      <path d="M 258 708 Q 288 712 312 746 L 408 832 L 392 852 L 278 776 L 252 752 Z" fill="#F4C9AE" class="ink" />
-      <path d="M 405 830 L 444 824 Q 464 822 466 838 Q 466 850 444 864 L 402 890 Q 392 894 388 880 L 392 850 Z" fill="#FFFFFF" class="ink" />
-      <path d="M 392 850 L 405 830 L 418 840 L 406 862 Z" fill="#90CDF4" class="ink-thin" />
-      <path d="M 398 885 L 465 842 L 466 850 L 402 890 Z" fill="#EDF2F7" class="ink-thin" />
-      <line x1="422" y1="830" x2="430" y2="838" class="ink-thin" />
-      <line x1="432" y1="828" x2="440" y2="836" class="ink-thin" />
-    </g>
-
-    <g id="girl-skirt">
-      <path d="M 164 785 L 265 704 Q 294 736 302 828 Q 305 882 288 906 L 246 924 Q 225 872 195 858 Z" fill="url(#skirtGrad)" class="ink" />
-      <path d="M 218 758 Q 246 818 258 914" fill="none" stroke="#6B9AC4" stroke-width="2" />
-      <path d="M 248 734 Q 274 802 282 902" fill="none" stroke="#6B9AC4" stroke-width="2" />
-    </g>
-
-    <g id="eames-shell">
-      <path d="M 42 668 Q 108 648 158 666 Q 192 732 232 752 L 246 756 Q 214 782 204 845 Q 178 904 114 902 L 42 882 Z" fill="url(#chairBlue)" class="ink" />
-      <path d="M 154 672 Q 186 734 226 756 Q 198 784 190 842" fill="none" stroke="#D6E8F8" stroke-width="3" />
-    </g>
-
-    <g id="girl-torso">
-      <g class="anim-left-typing">
-        <path d="M 38 568 Q 98 625 178 588 L 188 612 Q 92 678 14 632 Z" fill="url(#sweaterGrad)" class="ink" />
-        <path d="M 176 588 Q 198 576 218 584 Q 226 588 216 592 L 204 590 L 222 595 Q 226 600 212 601 L 186 608 Z" fill="#F1C3A7" class="ink" />
-      </g>
-      <path d="M 34 552 Q 48 532 96 530 Q 146 530 166 552 L 188 586 Q 108 606 16 584 Z" fill="#F3C7AC" class="ink" />
-      <path d="M 12 582 Q 108 608 194 584 L 244 654 L 226 748 Q 158 785 88 765 L 12 675 Z" fill="url(#sweaterGrad)" class="ink" />
-      <path d="M 6 576 Q 108 604 202 576 L 214 612 Q 108 642 0 612 Z" fill="#E39CA9" class="ink" />
-      <g stroke="#B86B79" stroke-width="1.4">
-        <line x1="20" y1="582" x2="18" y2="615" />
-        <line x1="36" y1="586" x2="35" y2="619" />
-        <line x1="52" y1="590" x2="52" y2="623" />
-        <line x1="68" y1="593" x2="68" y2="626" />
-        <line x1="84" y1="595" x2="84" y2="628" />
-        <line x1="100" y1="596" x2="100" y2="629" />
-        <line x1="116" y1="596" x2="116" y2="629" />
-        <line x1="132" y1="594" x2="133" y2="627" />
-        <line x1="148" y1="591" x2="150" y2="624" />
-        <line x1="164" y1="587" x2="167" y2="620" />
-        <line x1="180" y1="583" x2="184" y2="615" />
-      </g>
-      <g fill="none" stroke="#B86B79" stroke-width="1.3" opacity="0.75">
-        <path d="M 145 645 L 154 652 L 146 660 L 155 668 L 147 676 L 156 684 L 148 692 L 157 700 L 149 708 L 158 716" />
-        <path d="M 172 640 L 181 647 L 173 655 L 182 663 L 174 671 L 183 679 L 175 687 L 184 695 L 176 703 L 185 711" />
-        <path d="M 198 635 L 207 642 L 199 650 L 208 658 L 200 666 L 209 674 L 201 682 L 210 690 L 202 698 L 211 706" />
-      </g>
-      <g class="anim-right-typing">
-        <path d="M 198 588 Q 268 648 352 596 L 366 624 Q 268 708 188 648 Z" fill="url(#sweaterGrad)" class="ink" />
-        <rect x="348" y="594" width="16" height="32" rx="4" transform="rotate(-24 356 610)" fill="#D98E9C" class="ink" />
-        <path d="M 364 598 Q 388 584 414 594 Q 422 600 416 612 L 404 612 L 396 622 L 368 620 Z" fill="#F1C3A7" class="ink" />
-      </g>
-    </g>
-
-    <g id="knit-blanket">
-      <path d="M -8 662 Q 42 642 136 662 Q 152 688 144 762 Q 148 824 142 894 Q 68 912 -8 892 Z" fill="#8DA855" class="ink" />
-      <g fill="#9BB661" stroke="#3D4B22" stroke-width="1.6" stroke-linejoin="round">
-        <ellipse cx="12" cy="686" rx="9" ry="18" transform="rotate(-14 12 686)" />
-        <ellipse cx="26" cy="688" rx="9" ry="18" transform="rotate(14 26 688)" />
-        <ellipse cx="12" cy="718" rx="9" ry="18" transform="rotate(-14 12 718)" />
-        <ellipse cx="26" cy="720" rx="9" ry="18" transform="rotate(14 26 720)" />
-        <ellipse cx="12" cy="750" rx="9" ry="18" transform="rotate(-14 12 750)" />
-        <ellipse cx="26" cy="752" rx="9" ry="18" transform="rotate(14 26 752)" />
-        <ellipse cx="12" cy="782" rx="9" ry="18" transform="rotate(-14 12 782)" />
-        <ellipse cx="26" cy="784" rx="9" ry="18" transform="rotate(14 26 784)" />
-        <ellipse cx="12" cy="814" rx="9" ry="18" transform="rotate(-14 12 814)" />
-        <ellipse cx="26" cy="816" rx="9" ry="18" transform="rotate(14 26 816)" />
-        <ellipse cx="12" cy="846" rx="9" ry="18" transform="rotate(-14 12 846)" />
-        <ellipse cx="26" cy="848" rx="9" ry="18" transform="rotate(14 26 848)" />
-        <ellipse cx="12" cy="878" rx="9" ry="16" transform="rotate(-14 12 878)" />
-        <ellipse cx="26" cy="880" rx="9" ry="16" transform="rotate(14 26 880)" />
-
-        <ellipse cx="48" cy="686" rx="9" ry="18" transform="rotate(-14 48 686)" />
-        <ellipse cx="62" cy="688" rx="9" ry="18" transform="rotate(14 62 688)" />
-        <ellipse cx="48" cy="718" rx="9" ry="18" transform="rotate(-14 48 718)" />
-        <ellipse cx="62" cy="720" rx="9" ry="18" transform="rotate(14 62 720)" />
-        <ellipse cx="48" cy="750" rx="9" ry="18" transform="rotate(-14 48 750)" />
-        <ellipse cx="62" cy="752" rx="9" ry="18" transform="rotate(14 62 752)" />
-        <ellipse cx="48" cy="782" rx="9" ry="18" transform="rotate(-14 48 782)" />
-        <ellipse cx="62" cy="784" rx="9" ry="18" transform="rotate(14 62 784)" />
-        <ellipse cx="48" cy="814" rx="9" ry="18" transform="rotate(-14 48 814)" />
-        <ellipse cx="62" cy="816" rx="9" ry="18" transform="rotate(14 62 816)" />
-        <ellipse cx="48" cy="846" rx="9" ry="18" transform="rotate(-14 48 846)" />
-        <ellipse cx="62" cy="848" rx="9" ry="18" transform="rotate(14 62 848)" />
-        <ellipse cx="48" cy="878" rx="9" ry="16" transform="rotate(-14 48 878)" />
-        <ellipse cx="62" cy="880" rx="9" ry="16" transform="rotate(14 62 880)" />
-
-        <ellipse cx="84" cy="686" rx="9" ry="18" transform="rotate(-14 84 686)" />
-        <ellipse cx="98" cy="688" rx="9" ry="18" transform="rotate(14 98 688)" />
-        <ellipse cx="84" cy="718" rx="9" ry="18" transform="rotate(-14 84 718)" />
-        <ellipse cx="98" cy="720" rx="9" ry="18" transform="rotate(14 98 720)" />
-        <ellipse cx="84" cy="750" rx="9" ry="18" transform="rotate(-14 84 750)" />
-        <ellipse cx="98" cy="752" rx="9" ry="18" transform="rotate(14 98 752)" />
-        <ellipse cx="84" cy="782" rx="9" ry="18" transform="rotate(-14 84 782)" />
-        <ellipse cx="98" cy="784" rx="9" ry="18" transform="rotate(14 98 784)" />
-        <ellipse cx="84" cy="814" rx="9" ry="18" transform="rotate(-14 84 814)" />
-        <ellipse cx="98" cy="816" rx="9" ry="18" transform="rotate(14 98 816)" />
-        <ellipse cx="84" cy="846" rx="9" ry="18" transform="rotate(-14 84 846)" />
-        <ellipse cx="98" cy="848" rx="9" ry="18" transform="rotate(14 98 848)" />
-        <ellipse cx="84" cy="878" rx="9" ry="16" transform="rotate(-14 84 878)" />
-        <ellipse cx="98" cy="880" rx="9" ry="16" transform="rotate(14 98 880)" />
-
-        <ellipse cx="118" cy="688" rx="8" ry="17" transform="rotate(-14 118 688)" />
-        <ellipse cx="131" cy="690" rx="8" ry="17" transform="rotate(14 131 690)" />
-        <ellipse cx="118" cy="720" rx="8" ry="17" transform="rotate(-14 118 720)" />
-        <ellipse cx="131" cy="722" rx="8" ry="17" transform="rotate(14 131 722)" />
-        <ellipse cx="118" cy="752" rx="8" ry="17" transform="rotate(-14 118 752)" />
-        <ellipse cx="131" cy="754" rx="8" ry="17" transform="rotate(14 131 754)" />
-        <ellipse cx="118" cy="784" rx="8" ry="17" transform="rotate(-14 118 784)" />
-        <ellipse cx="131" cy="786" rx="8" ry="17" transform="rotate(14 131 786)" />
-        <ellipse cx="118" cy="816" rx="8" ry="17" transform="rotate(-14 118 816)" />
-        <ellipse cx="131" cy="818" rx="8" ry="17" transform="rotate(14 131 818)" />
-        <ellipse cx="118" cy="848" rx="8" ry="17" transform="rotate(-14 118 848)" />
-        <ellipse cx="131" cy="850" rx="8" ry="17" transform="rotate(14 131 850)" />
-        <ellipse cx="118" cy="878" rx="8" ry="15" transform="rotate(-14 118 878)" />
-        <ellipse cx="131" cy="880" rx="8" ry="15" transform="rotate(14 131 880)" />
-      </g>
-    </g>
-
-    <g id="girl-hair-and-head" class="anim-head">
-      <path d="M 156 446 Q 166 462 162 480 L 146 492 Z" fill="#F3C7AC" class="ink-thin" />
-      <path d="M 162 456 L 166 454" class="ink-thin" />
-      <path d="M 88 372 C 42 376, 16 422, 22 478 C 26 518, 46 544, 88 548 C 132 548, 158 518, 162 472 C 166 418, 136 368, 88 372 Z" fill="#7D6752" class="ink" />
-      <g fill="none" stroke-linecap="round">
-        <path d="M 82 374 C 46 392, 32 442, 48 498 C 58 524, 76 538, 92 544" stroke="#4D3E30" stroke-width="3.5" />
-        <path d="M 94 374 C 128 394, 144 442, 130 498 C 120 524, 104 538, 88 544" stroke="#4D3E30" stroke-width="3.5" />
-        <path d="M 74 382 C 44 408, 38 456, 56 508" stroke="#D8C8B4" stroke-width="3" />
-        <path d="M 104 382 C 134 408, 140 456, 122 508" stroke="#D8C8B4" stroke-width="3" />
-        <path d="M 88 380 C 76 420, 78 465, 88 508" stroke="#BFA992" stroke-width="2.8" />
-        <path d="M 96 385 C 110 425, 108 465, 96 508" stroke="#BFA992" stroke-width="2.8" />
-      </g>
-      <path d="M 32 496 Q 22 528 34 552" fill="none" stroke="#5E4B3B" stroke-width="2.2" stroke-linecap="round" />
-      <path d="M 156 488 Q 168 522 152 548" fill="none" stroke="#5E4B3B" stroke-width="2.2" stroke-linecap="round" />
-
-      <g id="braid">
-        <path d="M 52 512 Q 36 534 54 556 Q 76 566 94 546 Q 82 522 52 512 Z" fill="#8C735B" class="ink" />
-        <path d="M 134 512 Q 148 534 130 556 Q 108 566 90 546 Q 102 522 134 512 Z" fill="#78614B" class="ink" />
-        <path d="M 56 524 Q 72 544 88 546" fill="none" stroke="#DECBB7" stroke-width="2.2" />
-        <path d="M 128 524 Q 112 544 96 546" fill="none" stroke="#DECBB7" stroke-width="2.2" />
-        <path d="M 48 552 Q 34 576 52 598 Q 76 608 94 588 Q 82 564 48 552 Z" fill="#78614B" class="ink" />
-        <path d="M 136 552 Q 150 576 132 598 Q 108 608 90 588 Q 102 564 136 552 Z" fill="#8C735B" class="ink" />
-        <path d="M 52 564 Q 70 586 88 588" fill="none" stroke="#DECBB7" stroke-width="2.2" />
-        <path d="M 130 564 Q 114 586 96 588" fill="none" stroke="#DECBB7" stroke-width="2.2" />
-        <path d="M 52 594 Q 38 618 56 640 Q 78 650 96 630 Q 84 606 52 594 Z" fill="#8C735B" class="ink" />
-        <path d="M 134 594 Q 148 618 130 640 Q 108 650 90 630 Q 102 606 134 594 Z" fill="#78614B" class="ink" />
-        <path d="M 56 606 Q 72 628 88 630" fill="none" stroke="#DECBB7" stroke-width="2.2" />
-        <path d="M 128 606 Q 112 628 96 630" fill="none" stroke="#DECBB7" stroke-width="2.2" />
-        <path d="M 56 636 Q 44 660 62 682 Q 84 692 100 672 Q 88 648 56 636 Z" fill="#78614B" class="ink" />
-        <path d="M 132 636 Q 144 660 126 682 Q 106 692 92 672 Q 104 648 132 636 Z" fill="#8C735B" class="ink" />
-        <path d="M 60 648 Q 76 670 92 672" fill="none" stroke="#DECBB7" stroke-width="2.2" />
-        <path d="M 126 648 Q 112 670 98 672" fill="none" stroke="#DECBB7" stroke-width="2.2" />
-        <path d="M 62 678 Q 52 702 68 722 Q 88 730 104 712 Q 92 690 62 678 Z" fill="#8C735B" class="ink" />
-        <path d="M 128 678 Q 138 702 122 722 Q 104 730 94 712 Q 104 690 128 678 Z" fill="#78614B" class="ink" />
-        <path d="M 80 732 Q 66 778 88 832 Q 112 812 122 768 Q 118 746 108 732 Z" fill="#A68D74" class="ink" />
-        <path d="M 88 742 Q 82 782 90 822" fill="none" stroke="#E2D2C0" stroke-width="2.5" />
-        <path d="M 102 742 Q 106 776 96 816" fill="none" stroke="#5E4B3B" stroke-width="2" />
-      </g>
-
-      <g transform="translate(94, 718)">
-        <path d="M -4 -4 L -28 -16 Q -34 -4 -26 6 L -4 2 Z" fill="#FFFFFF" class="ink" />
-        <path d="M 4 -4 L 28 -14 Q 34 -2 26 8 L 4 2 Z" fill="#FFFFFF" class="ink" />
-        <polygon points="-4,2 -24,52 -10,56 0,6" fill="#F8FAFC" class="ink" />
-        <polygon points="4,2 24,64 10,68 0,6" fill="#FFFFFF" class="ink" />
-        <rect x="-6" y="-5" width="12" height="10" rx="3" fill="#FFFFFF" class="ink" />
+    
+    <g transform="translate(1156, 758)">
+      
+      <ellipse cx="118" cy="158" rx="122" ry="22" fill="#CBD5E1" opacity="0.75" />
+      
+      <path d="M 24 98 Q 24 44 118 44 Q 212 44 212 98 Q 216 148 118 152 Q 20 148 24 98 Z" fill="#F4ACB7" class="ink" />
+      <path d="M 48 64 Q 118 52 188 64" fill="none" stroke="#FFE5EC" stroke-width="2.5" stroke-linecap="round" />
+      <path d="M 32 102 Q 118 116 204 102" fill="none" stroke="#D98290" stroke-width="2" />
+      
+      <g transform="translate(76, 12)">
+        <ellipse cx="42" cy="30" rx="34" ry="18" fill="#FFFFFF" class="ink" />
+        
+        <polygon points="14,18 18,4 28,14" fill="#FFFFFF" class="ink" />
+        <polygon points="34,14 44,4 48,18" fill="#FFFFFF" class="ink" />
+        <circle cx="31" cy="22" r="14" fill="#FFFFFF" class="ink" />
+        
+        <path d="M 23 22 Q 26 25 29 22" fill="none" stroke="#1E1C1A" stroke-width="1.5" />
+        <path d="M 34 22 Q 37 25 40 22" fill="none" stroke="#1E1C1A" stroke-width="1.5" />
+        <circle cx="31.5" cy="26" r="1.8" fill="#F472B6" />
+        
+        <path d="M 74 30 Q 86 22 80 12 Q 74 6 66 14" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+        <path d="M 74 30 Q 86 22 80 12 Q 74 6 66 14" fill="none" class="ink-thin" />
       </g>
     </g>
   </g>
