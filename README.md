@@ -3,9 +3,7 @@
 <p align="center">
   <img src="./banner.svg" alt="The Code Station CSS Art" width="720" />
 </p>
-**Connect with Me:**  
-[Portfolio](https://aachalpardeshi.tech) | [LinkedIn](https://linkedin.com/in/aachal-pardeshi-258257225) | [Instagram](https://www.instagram.com/thecodestation_/) | [Twitter](https://twitter.com/aachal28) | [YouTube](https://youtube.com/@the.codestation?si=RxRop7UK24jHUKfl?sub_confirmation=1) | [Website](https://thecodestation.in)
-| [Contact me](https://topmate.io/aachal28")
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=26b2cvbtfsh5hbyp21n432hma&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false)](https://github.com/kittinan/spotify-github-profile)
 
 --------------------------------------------------------------------------------------------------------------------------------------------------
 
