@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Code Station - CSS Art</title>
+  <style>
+    :root {
+      --bg-yellow: #ffd54f;
+      --bg-yellow-dark: #ffca28;
+      --desk-top: #3e2723;
+      --desk-front: #281815;
+      --skin: #f3c19d;
+      --skin-shadow: #dfa680;
+      --hair: #1c1917;
+      --shirt: #18181b;
+      --monitor-bezel: #1e293b;
+      --screen-bg: #0f172a;
+      --neon-pink: #ff2a85;
+      --neon-cyan: #00f0ff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 50% 40%, var(--bg-yellow) 0%, var(--bg-yellow-dark) 100%);
+      font-family: 'Courier New', Courier, monospace;
+      overflow: hidden;
+    }
+
+    .scene {
+      position: relative;
+      width: 720px;
+      height: 540px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+    }
+
+    /* ================= NEON WALL SIGN ================= */
+    .neon-sign {
+      position: absolute;
+      top: 42px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 14px 28px;
+      background: #18121e;
+      border: 3px solid var(--neon-cyan);
+      border-radius: 12px;
+      box-shadow:
+        0 0 12px var(--neon-cyan),
+        inset 0 0 12px var(--neon-cyan),
+        0 12px 24px rgba(0, 0, 0, 0.25);
+      text-align: center;
+      z-index: 2;
+    }
+
+    .neon-text {
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #fff;
+      text-shadow:
+        0 0 5px #fff,
+        0 0 12px var(--neon-pink),
+        0 0 24px var(--neon-pink),
+        0 0 40px var(--neon-pink);
+      animation: flicker 4s infinite alternate;
+    }
+
+    .neon-sub {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 4px;
+      color: var(--neon-cyan);
+      margin-top: 4px;
+      text-shadow: 0 0 8px var(--neon-cyan);
+    }
+
+    /* ================= PC MONITOR & SETUP ================= */
+    .pc-setup {
+      position: absolute;
+      bottom: 130px;
+      left: 145px;
+      z-index: 3;
+    }
+
+    .monitor {
+      width: 240px;
+      height: 155px;
+      background: var(--monitor-bezel);
+      border-radius: 12px;
+      padding: 10px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+      position: relative;
+    }
+
+    .screen {
+      width: 100%;
+      height: 100%;
+      background: var(--screen-bg);
+      border-radius: 6px;
+      padding: 12px;
+      overflow: hidden;
+      position: relative;
+      box-shadow: inset 0 0 15px rgba(0, 240, 255, 0.15);
+    }
+
+    /* Animated Code Lines on Screen */
+    .code-line {
+      height: 6px;
+      border-radius: 3px;
+      margin-bottom: 8px;
+      animation: typingPulse 1.8s infinite ease-in-out;
+    }
+
+    .c-pink { background: #f472b6; width: 45%; }
+    .c-cyan { background: #38bdf8; width: 75%; margin-left: 12px; animation-delay: 0.2s; }
+    .c-green { background: #4ade80; width: 60%; margin-left: 12px; animation-delay: 0.4s; }
+    .c-yellow { background: #facc15; width: 82%; margin-left: 24px; animation-delay: 0.6s; }
+    .c-purple { background: #c084fc; width: 50%; margin-left: 12px; animation-delay: 0.8s; }
+    .c-cyan-2 { background: #38bdf8; width: 35%; animation-delay: 1s; }
+
+    .cursor {
+      display: inline-block;
+      width: 6px;
+      height: 10px;
+      background: #4ade80;
+      animation: blink 0.8s infinite;
+    }
+
+    .monitor-stand {
+      width: 32px;
+      height: 36px;
+      background: #334155;
+      margin: 0 auto;
+    }
+
+    .monitor-base {
+      width: 90px;
+      height: 8px;
+      background: #1e293b;
+      border-radius: 4px;
+      margin: 0 auto;
+    }
+
+    /* Coffee Mug */
+    .mug {
+      position: absolute;
+      bottom: 130px;
+      left: 90px;
+      width: 34px;
+      height: 40px;
+      background: #ffffff;
+      border-radius: 4px 4px 10px 10px;
+      box-shadow: inset -6px 0 0 #e2e8f0;
+      z-index: 4;
+    }
+
+    .mug::after {
+      content: '';
+      position: absolute;
+      right: -10px;
+      top: 7px;
+      width: 10px;
+      height: 18px;
+      border: 4px solid #ffffff;
+      border-left: none;
+      border-radius: 0 8px 8px 0;
+    }
+
+    /* Plant */
+    .plant-pot {
+      position: absolute;
+      bottom: 130px;
+      right: 95px;
+      width: 44px;
+      height: 38px;
+      background: #e07a5f;
+      border-radius: 4px 4px 12px 12px;
+      z-index: 4;
+    }
+
+    .leaf {
+      position: absolute;
+      bottom: 34px;
+      width: 18px;
+      height: 34px;
+      background: #2a9d8f;
+      border-radius: 50% 0 50% 0;
+    }
+    .leaf.l1 { left: 4px; transform: rotate(-25deg); }
+    .leaf.l2 { left: 14px; height: 42px; background: #21867a; }
+    .leaf.l3 { right: 4px; transform: rotate(30deg) scaleX(-1); }
+
+    /* ================= GIRL TYPING ================= */
+    .girl {
+      position: absolute;
+      bottom: 130px;
+      right: 185px;
+      width: 170px;
+      height: 250px;
+      z-index: 5;
+    }
+
+    /* Long Straight Dark Hair (Back Layer) */
+    .hair-back {
+      position: absolute;
+      top: 18px;
+      right: 12px;
+      width: 96px;
+      height: 175px;
+      background: var(--hair);
+      border-radius: 48px 48px 16px 24px;
+      z-index: 1;
+    }
+
+    /* Head (Side/Three-Quarter Profile facing left toward PC) */
+    .head {
+      position: absolute;
+      top: 24px;
+      left: 34px;
+      width: 72px;
+      height: 82px;
+      background: var(--skin);
+      border-radius: 36px 36px 32px 38px;
+      z-index: 3;
+    }
+
+    /* Glasses & Eye */
+    .glasses {
+      position: absolute;
+      top: 34px;
+      left: 6px;
+      width: 24px;
+      height: 18px;
+      border: 2.5px solid #18181b;
+      border-radius: 5px;
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    .glasses::after {
+      content: '';
+      position: absolute;
+      top: 6px;
+      left: 22px;
+      width: 22px;
+      height: 2.5px;
+      background: #18181b;
+    }
+
+    .eye {
+      position: absolute;
+      top: 5px;
+      left: 6px;
+      width: 5px;
+      height: 5px;
+      background: #18181b;
+      border-radius: 50%;
+    }
+
+    .smile {
+      position: absolute;
+      bottom: 18px;
+      left: 14px;
+      width: 12px;
+      height: 6px;
+      border-bottom: 2.5px solid #b45309;
+      border-radius: 0 0 10px 10px;
+    }
+
+    /* Front Hair Strand */
+    .hair-front {
+      position: absolute;
+      top: 16px;
+      left: 36px;
+      width: 78px;
+      height: 165px;
+      background: var(--hair);
+      border-radius: 40px 45px 10px 40px;
+      clip-path: polygon(28% 0%, 100% 0%, 100% 100%, 42% 100%, 48% 42%, 15% 32%);
+      z-index: 4;
+    }
+
+    /* Neck */
+    .neck {
+      position: absolute;
+      top: 98px;
+      left: 62px;
+      width: 22px;
+      height: 24px;
+      background: var(--skin-shadow);
+      z-index: 2;
+    }
+
+    /* Torso (Black T-Shirt) */
+    .torso {
+      position: absolute;
+      top: 116px;
+      left: 34px;
+      width: 84px;
+      height: 134px;
+      background: var(--shirt);
+      border-radius: 36px 36px 0 0;
+      z-index: 3;
+    }
+
+    /* Typing Arms & Hands */
+    .arm-back {
+      position: absolute;
+      top: 132px;
+      left: -18px;
+      width: 75px;
+      height: 22px;
+      background: var(--skin-shadow);
+      border-radius: 12px;
+      transform: rotate(18deg);
+      z-index: 2;
+      animation: typeLeft 0.35s infinite alternate;
+    }
+
+    .arm-front {
+      position: absolute;
+      top: 138px;
+      left: -10px;
+      width: 82px;
+      height: 24px;
+      background: var(--skin);
+      border-radius: 14px;
+      transform: rotate(12deg);
+      z-index: 5;
+      animation: typeRight 0.35s infinite alternate-reverse;
+    }
+
+    .sleeve {
+      position: absolute;
+      right: -4px;
+      top: -3px;
+      width: 36px;
+      height: 30px;
+      background: var(--shirt);
+      border-radius: 12px;
+    }
+
+    /* Keyboard */
+    .keyboard {
+      position: absolute;
+      bottom: 130px;
+      left: 295px;
+      width: 78px;
+      height: 8px;
+      background: #475569;
+      border-radius: 4px 4px 0 0;
+      z-index: 6;
+    }
+
+    /* ================= DESK ================= */
+    .desk {
+      position: absolute;
+      bottom: 0;
+      width: 640px;
+      height: 130px;
+      z-index: 6;
+    }
+
+    .desk-surface {
+      width: 100%;
+      height: 18px;
+      background: var(--desk-top);
+      border-radius: 8px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .desk-body {
+      width: 580px;
+      height: 112px;
+      margin: 0 auto;
+      background: var(--desk-front);
+      display: flex;
+      justify-content: space-between;
+      padding: 16px 24px;
+    }
+
+    .drawer {
+      width: 140px;
+      height: 80px;
+      border: 2px solid #3e2723;
+      border-radius: 6px;
+      position: relative;
+    }
+
+    .drawer::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 28px;
+      height: 5px;
+      background: #ffd54f;
+      border-radius: 3px;
+    }
+
+    /* ================= ANIMATIONS ================= */
+    @keyframes typeLeft {
+      0% { transform: rotate(18deg) translateY(0); }
+      100% { transform: rotate(15deg) translateY(-3px); }
+    }
+
+    @keyframes typeRight {
+      0% { transform: rotate(12deg) translateY(0); }
+      100% { transform: rotate(9deg) translateY(-4px); }
+    }
+
+    @keyframes typingPulse {
+      0%, 100% { opacity: 0.75; }
+      50% { opacity: 1; }
+    }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    @keyframes flicker {
+      0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+        text-shadow:
+          0 0 5px #fff,
+          0 0 12px var(--neon-pink),
+          0 0 24px var(--neon-pink),
+          0 0 40px var(--neon-pink);
+      }
+      20%, 24%, 55% {
+        text-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="scene">
+    <!-- Neon Wall Sign -->
+    <div class="neon-sign">
+      <span class="neon-text">The Code Station</span>
+      <span class="neon-sub">&lt; BUILD • SHIP • REPEAT /&gt;</span>
+    </div>
+
+    <!-- Coffee Mug -->
+    <div class="mug"></div>
+
+    <!-- PC Setup -->
+    <div class="pc-setup">
+      <div class="monitor">
+        <div class="screen">
+          <div class="code-line c-pink"></div>
+          <div class="code-line c-cyan"></div>
+          <div class="code-line c-green"></div>
+          <div class="code-line c-yellow"></div>
+          <div class="code-line c-purple"></div>
+          <div class="code-line c-cyan-2"></div>
+          <span class="cursor"></span>
+        </div>
+      </div>
+      <div class="monitor-stand"></div>
+      <div class="monitor-base"></div>
+    </div>
+
+    <!-- Keyboard -->
+    <div class="keyboard"></div>
+
+    <!-- Girl Typing -->
+    <div class="girl">
+      <div class="hair-back"></div>
+      <div class="head">
+        <div class="glasses"><div class="eye"></div></div>
+        <div class="smile"></div>
+      </div>
+      <div class="hair-front"></div>
+      <div class="neck"></div>
+      <div class="arm-back"></div>
+      <div class="torso"></div>
+      <div class="arm-front">
+        <div class="sleeve"></div>
+      </div>
+    </div>
+
+    <!-- Desk Plant -->
+    <div class="plant-pot">
+      <div class="leaf l1"></div>
+      <div class="leaf l2"></div>
+      <div class="leaf l3"></div>
+    </div>
+
+    <!-- Desk -->
+    <div class="desk">
+      <div class="desk-surface"></div>
+      <div class="desk-body">
+        <div class="drawer"></div>
+        <div class="drawer"></div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
