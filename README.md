@@ -1,10 +1,6 @@
 # Hi 👋, I'm Aachal, a Developer, Designer, and Content Creator.
 <br>
-<p align="center">
-  <img src="./banner.svg" alt="The Code Station CSS Art" width="720" />
-</p>
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=26b2cvbtfsh5hbyp21n432hma&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false)](https://github.com/kittinan/spotify-github-profile)
-
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=26b2cvbtfsh5hbyp21n432hma&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 --------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## About Me 🔍
