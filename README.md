@@ -1,6 +1,8 @@
 # Hi 👋, I'm Aachal, a Developer, Designer, and Content Creator.
 <br>
-
+<p align="center">
+  <img src="./banner.svg" alt="The Code Station CSS Art" width="720" />
+</p>
 **Connect with Me:**  
 [Portfolio](https://aachalpardeshi.tech) | [LinkedIn](https://linkedin.com/in/aachal-pardeshi-258257225) | [Instagram](https://www.instagram.com/thecodestation_/) | [Twitter](https://twitter.com/aachal28) | [YouTube](https://youtube.com/@the.codestation?si=RxRop7UK24jHUKfl?sub_confirmation=1) | [Website](https://thecodestation.in)
 | [Contact me](https://topmate.io/aachal28")
